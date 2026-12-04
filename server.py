@@ -64,6 +64,10 @@ HTML_PAGE = """<!DOCTYPE html>
       <option value="Yes">CORS: Yes</option>
       <option value="No">CORS: No</option>
     </select>
+    <select id="region" onchange="loadApis()">
+      <option value="">All Regions (Global + India)</option>
+      <option value="india">India Only (DPI & Indian APIs)</option>
+    </select>
   </div>
 
   <div class="grid" id="grid"></div>
@@ -139,6 +143,7 @@ async function loadApis() {
     sub_sub_category: document.getElementById('sub_sub_category').value,
     auth: document.getElementById('auth').value,
     cors: document.getElementById('cors').value,
+    region: document.getElementById('region').value,
   });
   const res = await fetch('/api/list?' + params.toString());
   const data = await res.json();
@@ -233,6 +238,7 @@ class Handler(BaseHTTPRequestHandler):
             sub_sub = qs.get("sub_sub_category", [""])[0].strip()
             auth = qs.get("auth", [""])[0].strip()
             cors = qs.get("cors", [""])[0].strip()
+            region = qs.get("region", [""])[0].strip()
 
             where, params = [], []
             if q:
@@ -253,6 +259,8 @@ class Handler(BaseHTTPRequestHandler):
             if cors:
                 where.append("cors = ?")
                 params.append(cors)
+            if region == "india":
+                where.append("(name LIKE '%India%' OR description LIKE '%India%' OR name LIKE '%VAHAN%' OR name LIKE '%Sarathi%' OR name LIKE '%BHASHINI%' OR name LIKE '%ABDM%' OR name LIKE '%IMD%' OR name LIKE '%FSSAI%' OR name LIKE '%ONDC%' OR name LIKE '%UPI%' OR name LIKE '%RBI%' OR name LIKE '%NSE%' OR name LIKE '%BSE%' OR name LIKE '%GST%' OR name LIKE '%ISRO%' OR name LIKE '%ULIP%')")
 
             clause = ("WHERE " + " AND ".join(where)) if where else ""
             conn = sqlite3.connect(DB_PATH)
