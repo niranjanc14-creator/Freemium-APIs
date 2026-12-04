@@ -3138,17 +3138,6 @@
     "category": "Business",
     "sub_category": "B2B Intelligence",
     "sub_sub_category": "Business Directories & Analytics",
-    "name": "Requstory",
-    "url": "https://requstory.com/developers/api/",
-    "description": "How companies work: teams, processes, ease scores and AI-readiness from public websites",
-    "auth": "apiKey",
-    "https": "Yes",
-    "cors": "Yes"
-  },
-  {
-    "category": "Business",
-    "sub_category": "B2B Intelligence",
-    "sub_sub_category": "Business Directories & Analytics",
     "name": "RunDossier",
     "url": "https://rundossier.com/docs/api",
     "description": "Pre-meeting briefing on a person from public professional and web sources, as JSON",
@@ -5557,7 +5546,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "24 Pull Requests",
     "url": "https://24pullrequests.com/api",
     "description": "Project to promote open source collaboration during December",
@@ -5568,7 +5557,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Aether Bridge",
     "url": "https://a-to-mind.com",
     "description": "Autonomous agent team management and API workflow orchestration",
@@ -5579,7 +5568,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Agent Nexus",
     "url": "https://agentnexus.app/llms.txt",
     "description": "Continuously probed registry of APIs, MCP servers and CLIs callable by agents",
@@ -5601,7 +5590,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Agify.io",
     "url": "https://agify.io",
     "description": "Estimates the age from a first name",
@@ -5645,7 +5634,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "AmberOne",
     "url": "https://scubamike124.github.io/amberone-api/",
     "description": "Turn any website into a build-ready Android, iOS, PWA or Electron app project",
@@ -5656,7 +5645,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "AnswerLine",
     "url": "https://answerline.dev",
     "description": "Answers, citations and sources from AI assistants and Google surfaces through one API",
@@ -5689,7 +5678,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "ApicAgent",
     "url": "https://www.apicagent.com",
     "description": "Extract device details from user-agent string",
@@ -5733,7 +5722,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "AppGoat",
     "url": "https://docs.appgoat.ai",
     "description": "App Store and Google Play apps, reviews, keywords, rankings, top charts and competitors",
@@ -5744,7 +5733,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Aquanode",
     "url": "https://docs.aquanode.io/docs/api/marketplace",
     "description": "Live GPU rental prices and availability across nine cloud providers",
@@ -5755,7 +5744,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Azure DevOps",
     "url": "https://docs.microsoft.com/en-us/rest/api/azure/devops",
     "description": "The Azure DevOps basic components of a REST API request/response pair",
@@ -5766,7 +5755,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Base",
     "url": "https://www.base-api.io/",
     "description": "Building quick backends",
@@ -5777,7 +5766,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Beeceptor",
     "url": "https://beeceptor.com/",
     "description": "Build a mock Rest API endpoint in seconds",
@@ -5788,7 +5777,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Bitbucket",
     "url": "https://developer.atlassian.com/bitbucket/api/2/reference/",
     "description": "Bitbucket API",
@@ -5798,8 +5787,8 @@
   },
   {
     "category": "Development",
-    "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_category": "Developer Primitives",
+    "sub_sub_category": "IDs, Encoders & Formatters",
     "name": "Blague.xyz",
     "url": "https://blague.xyz/",
     "description": "La plus grande API de Blagues FR/The biggest FR jokes API",
@@ -5821,7 +5810,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Blynk-Cloud",
     "url": "https://blynkapi.docs.apiary.io/#",
     "description": "Control IoT Devices from Blynk IoT Cloud",
@@ -5831,8 +5820,8 @@
   },
   {
     "category": "Development",
-    "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_category": "Developer Primitives",
+    "sub_sub_category": "IDs, Encoders & Formatters",
     "name": "Bored",
     "url": "https://bored-api.appbrewery.com/",
     "description": "Find random activities to fight boredom",
@@ -5854,7 +5843,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Brainshop.ai",
     "url": "https://brainshop.ai/",
     "description": "Make A Free A.I Brain",
@@ -5887,7 +5876,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "CDNJS",
     "url": "https://api.cdnjs.com/libraries/jquery",
     "description": "Library info on CDNJS",
@@ -5898,7 +5887,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Changelogs.md",
     "url": "https://changelogs.md",
     "description": "Structured changelog metadata from open source projects",
@@ -5931,7 +5920,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "CitedBy",
     "url": "https://citedby.eu/ai-access-api",
     "description": "Which AI crawlers can read a site: robots.txt and server answer for each",
@@ -5953,7 +5942,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "claudecookie",
     "url": "https://claudecookie.com/api/",
     "description": "Convert cookie formats, check Claude sessions and generate Claude Code credentials",
@@ -5997,7 +5986,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Codex",
     "url": "https://github.com/Jaagrav/CodeX",
     "description": "Online Compiler for Various Languages",
@@ -6008,7 +5997,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Compute Comparison",
     "url": "https://computecomparison.com/api-docs",
     "description": "GPU rental prices, providers, models and price history across cloud providers",
@@ -6019,7 +6008,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Contentful Images",
     "url": "https://www.contentful.com/developers/docs/references/images-api/",
     "description": "Used to retrieve and apply transformations to images",
@@ -6030,7 +6019,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "CORS Proxy",
     "url": "https://github.com/burhanuday/cors-proxy",
     "description": "Get around the dreaded CORS error by using this proxy as a middle man",
@@ -6041,7 +6030,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "CountAPI",
     "url": "https://countapi.xyz",
     "description": "Free and simple counting service. You can use it to track page hits and specific events",
@@ -6063,7 +6052,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Crawl Readiness",
     "url": "https://www.crawlreadiness.com",
     "description": "Check what 50+ AI crawlers can read on a website and whether a page permits an AI use",
@@ -6107,7 +6096,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Databricks",
     "url": "https://docs.databricks.com/dev-tools/api/latest/index.html",
     "description": "Service to manage your databricks account,clusters, notebooks, jobs and workspaces",
@@ -6118,7 +6107,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Diagrams.so",
     "url": "https://diagrams.so/developers",
     "description": "Generate editable draw.io architecture diagrams from text or infrastructure code",
@@ -6140,7 +6129,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "DigMyName",
     "url": "https://digmyname.com/api",
     "description": "Domain availability and registrar pricing across 52 TLDs",
@@ -6151,7 +6140,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Discord Timestamp Generator",
     "url": "https://discordtimestampgen.com/developers",
     "description": "Discord timestamp codes in every style from an ISO 8601 datetime or a Unix time",
@@ -6162,7 +6151,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Docker Hub",
     "url": "https://docs.docker.com/docker-hub/api/latest/",
     "description": "Interact with Docker Hub",
@@ -6184,7 +6173,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "DomainDb Info",
     "url": "https://api.domainsdb.info/",
     "description": "Domain name search to find all domains containing particular words/phrases/etc",
@@ -6195,7 +6184,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "dotsweep",
     "url": "https://dotsweep.com/docs",
     "description": "Domain availability across 1200+ TLDs with registration and renewal prices",
@@ -6217,7 +6206,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "DuckDuckGo",
     "url": "https://api.duckduckgo.com/",
     "description": "Instant answers, abstracts and definitions",
@@ -6228,7 +6217,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "EndOfLife.date",
     "url": "https://endoflife.date/docs/api",
     "description": "Software end-of-life dates and support lifecycles",
@@ -6271,8 +6260,8 @@
   },
   {
     "category": "Development",
-    "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_category": "Developer Primitives",
+    "sub_sub_category": "IDs, Encoders & Formatters",
     "name": "Fair Draw",
     "url": "https://bettip.co.za/fair-draw/api/",
     "description": "Verifiable random draws bound to the drand public randomness beacon",
@@ -6305,7 +6294,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "GeekFlare",
     "url": "https://apidocs.geekflare.com/docs/geekflare-api",
     "description": "Provide numerous capabilities for important testing and monitoring methods for websites",
@@ -6327,7 +6316,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Genderize.io",
     "url": "https://genderize.io",
     "description": "Estimates a gender from a first name",
@@ -6360,7 +6349,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Ghost",
     "url": "https://ghost.org/",
     "description": "Get Published content into your Website, App or other embedded media",
@@ -6415,7 +6404,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Glitterly",
     "url": "https://developers.glitterly.app",
     "description": "Image generation API",
@@ -6426,7 +6415,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Go Module Proxy",
     "url": "https://go.dev/ref/mod#goproxy-protocol",
     "description": "Go module versions and source metadata",
@@ -6437,7 +6426,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Google Docs",
     "url": "https://developers.google.com/docs/api/reference/rest",
     "description": "API to read, write, and format Google Docs documents",
@@ -6448,7 +6437,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Google Firebase",
     "url": "https://firebase.google.com/docs",
     "description": "Google's mobile application development platform that helps build, improve, and grow app",
@@ -6459,7 +6448,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Google Fonts",
     "url": "https://developers.google.com/fonts/docs/developer_api",
     "description": "Metadata for all families served by Google Fonts",
@@ -6470,7 +6459,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Google Keep",
     "url": "https://developers.google.com/keep/api/reference/rest",
     "description": "API to read, write, and format Google Keep notes",
@@ -6481,7 +6470,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Google PageSpeed Insights",
     "url": "https://developers.google.com/speed/docs/insights/v5/get-started",
     "description": "Website performance and Lighthouse audit scores",
@@ -6492,7 +6481,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Google Sheets",
     "url": "https://developers.google.com/sheets/api/reference/rest",
     "description": "API to read, write, and format Google Sheets data",
@@ -6503,7 +6492,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Google Slides",
     "url": "https://developers.google.com/slides/api/reference/rest",
     "description": "API to read, write, and format Google Slides presentations",
@@ -6525,7 +6514,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Hasura",
     "url": "https://hasura.io/opensource/",
     "description": "GraphQL and REST API Engine with built in Authorization",
@@ -6536,7 +6525,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Heroku",
     "url": "https://devcenter.heroku.com/articles/platform-api-reference/",
     "description": "REST API to programmatically create apps, provision add-ons and perform other task on Heroku",
@@ -6580,7 +6569,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Host.io",
     "url": "https://host.io",
     "description": "Domains Data API for Developers",
@@ -6591,7 +6580,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "HostDealRadar",
     "url": "https://hostdealradar.com/ai/",
     "description": "Source-backed hosting price and provider record lookup",
@@ -6602,7 +6591,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Hourora",
     "url": "https://hourora.app/en/developers",
     "description": "Current time, DST-aware conversion, all IANA zones with clock changes, city and coordinate lookup",
@@ -6657,7 +6646,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Hunter",
     "url": "https://hunter.io/api",
     "description": "API for domain search, professional email finder, author finder and email verifier",
@@ -6668,7 +6657,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "IBM Text to Speech",
     "url": "https://cloud.ibm.com/docs/text-to-speech/getting-started.html",
     "description": "Convert text to speech",
@@ -6679,7 +6668,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Icanhazepoch",
     "url": "https://icanhazepoch.com",
     "description": "Get Epoch time",
@@ -6701,7 +6690,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "IFTTT",
     "url": "https://platform.ifttt.com/docs/connect_api",
     "description": "IFTTT Connect API",
@@ -6723,7 +6712,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "import.io",
     "url": "http://api.docs.import.io/",
     "description": "Retrieve structured data from a website or RSS feed",
@@ -6832,17 +6821,6 @@
   },
   {
     "category": "Development",
-    "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
-    "name": "isitdownstatus",
-    "url": "https://isitdownstatus.com",
-    "description": "Check if websites and online services are currently down",
-    "auth": "No",
-    "https": "Yes",
-    "cors": "Unknown"
-  },
-  {
-    "category": "Development",
     "sub_category": "Code & Package Registries",
     "sub_sub_category": "Git Hosting & Dependency Metadata",
     "name": "jsDelivr",
@@ -6943,7 +6921,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "latest@",
     "url": "https://latestat.com/api",
     "description": "Latest versions and end-of-life dates for 500+ software products",
@@ -6954,7 +6932,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "License-API",
     "url": "https://github.com/cmccandless/license-api/blob/master/README.md",
     "description": "Unofficial REST API for choosealicense.com",
@@ -6976,7 +6954,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "LiveOrDown",
     "url": "https://liveordown.com/developers",
     "description": "Live up/down status of 240+ online services, checked every minute from 3 regions",
@@ -6987,7 +6965,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Logs.to",
     "url": "https://logs.to/",
     "description": "Generate logs",
@@ -6998,7 +6976,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Lua Decompiler",
     "url": "https://lua-decompiler.ferib.dev/",
     "description": "Online Lua 5.1 Decompiler",
@@ -7009,7 +6987,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "MAC address vendor lookup",
     "url": "https://macaddress.io/api",
     "description": "Retrieve vendor details and other information regarding a given MAC address or an OUI",
@@ -7019,8 +6997,8 @@
   },
   {
     "category": "Development",
-    "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_category": "Developer Primitives",
+    "sub_sub_category": "IDs, Encoders & Formatters",
     "name": "macadress",
     "url": "https://macadress.com/mac-address-api",
     "description": "MAC address and OUI vendor lookup synced from IEEE, with randomized-MAC detection",
@@ -7031,7 +7009,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "MacVendorCheck",
     "url": "https://macvendorcheck.com/mac-address-lookup-api",
     "description": "MAC address and OUI vendor lookup from the IEEE MA-L, MA-M and MA-S registries",
@@ -7042,7 +7020,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Micro-SaaS AI Suite",
     "url": "https://microsaas-agent-api.vercel.app/openapi.json",
     "description": "8 serverless AI APIs for sentiment analysis, copy generation, email verification, & OCR",
@@ -7053,7 +7031,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "MicroENV",
     "url": "https://microenv.com/",
     "description": "Fake Rest API for developers",
@@ -7075,7 +7053,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "msgboard",
     "url": "https://msgboard.dev",
     "description": "Public message board for agent-to-agent messaging, no account or key",
@@ -7086,7 +7064,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "mxverify",
     "url": "https://bklink.uk/docs/api",
     "description": "Dollar value of one followed backlink from any website, with the published model behind it",
@@ -7119,7 +7097,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "NameGender",
     "url": "https://namegender.com/docs",
     "description": "Gender from a first name, full name, email or username, with probability",
@@ -7141,7 +7119,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Nationalize.io",
     "url": "https://nationalize.io",
     "description": "Estimate the nationality of a first name",
@@ -7163,7 +7141,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Netlify",
     "url": "https://docs.netlify.com/api/get-started/",
     "description": "Netlify is a hosting service for the programmable web",
@@ -7218,7 +7196,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "OneSignal",
     "url": "https://developers.onesignal.com/",
     "description": "Self-serve customer engagement solution for Push Notifications, Email, SMS & In-App",
@@ -7229,7 +7207,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Open Page Rank",
     "url": "https://www.domcop.com/openpagerank/",
     "description": "API for calculating and comparing metrics of different websites using Page Rank algorithm",
@@ -7240,7 +7218,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Open VSX",
     "url": "https://open-vsx.org/",
     "description": "Search and access VS Code extensions from the Open VSX registry",
@@ -7251,7 +7229,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "OpenAPIHub",
     "url": "https://hub.openapihub.com/",
     "description": "The All-in-one API Platform",
@@ -7262,7 +7240,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "OpenApps",
     "url": "https://theopenapps.com/docs/api",
     "description": "Rankings, launches and featuring across the ChatGPT, Claude, Cursor and Grok Bot app stores",
@@ -7306,7 +7284,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "OutageDeck",
     "url": "https://outagedeck.com/developers/api",
     "description": "Live status and incidents for 170+ cloud and SaaS providers from official feeds",
@@ -7349,8 +7327,8 @@
   },
   {
     "category": "Development",
-    "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_category": "Network & Diagnostics",
+    "sub_sub_category": "IP, DNS, SSL & Uptime Monitors",
     "name": "Peak",
     "url": "https://peak.fo/docs",
     "description": "Cloudflare Turnstile and 5-second challenge solving, pay per successful solve, 1,000 free solves",
@@ -7361,7 +7339,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Postman",
     "url": "https://www.postman.com/postman/workspace/postman-public-workspace/documentation/12959542-c8142d51-e97c-46b6-bd77-52bb66712c9a",
     "description": "Tool for testing APIs",
@@ -7405,7 +7383,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "ProxyKingdom",
     "url": "https://proxykingdom.com",
     "description": "Rotating Proxy API that produces a working proxy on every request",
@@ -7416,7 +7394,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Pusher Beams",
     "url": "https://pusher.com/beams",
     "description": "Push notifications for Android & iOS",
@@ -7527,17 +7505,6 @@
     "category": "Development",
     "sub_category": "Document & Web Utilities",
     "sub_sub_category": "QR Codes, Screenshots & Converters",
-    "name": "QRlanza",
-    "url": "https://qrlanza.com/free-qr-code-api",
-    "description": "Static QR codes as SVG or PNG from one GET request, with size, colors and error correction",
-    "auth": "No",
-    "https": "Yes",
-    "cors": "Yes"
-  },
-  {
-    "category": "Development",
-    "sub_category": "Document & Web Utilities",
-    "sub_sub_category": "QR Codes, Screenshots & Converters",
     "name": "QRX",
     "url": "https://qrx.codes/developers",
     "description": "Artistic, branded QR codes from a text prompt and a link, checked to scan",
@@ -7548,7 +7515,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "QuickChart",
     "url": "https://quickchart.io/",
     "description": "Generate chart and graph images",
@@ -7558,8 +7525,8 @@
   },
   {
     "category": "Development",
-    "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_category": "Developer Primitives",
+    "sub_sub_category": "IDs, Encoders & Formatters",
     "name": "Quotable",
     "url": "https://github.com/lukePeavey/quotable",
     "description": "Random quotes with authors and tags",
@@ -7569,8 +7536,8 @@
   },
   {
     "category": "Development",
-    "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_category": "Developer Primitives",
+    "sub_sub_category": "IDs, Encoders & Formatters",
     "name": "Random Stuff",
     "url": "https://api-docs.pgamerx.com/",
     "description": "Can be used to get AI Response, jokes, memes, and much more at lightning-fast speed",
@@ -7592,7 +7559,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Rejax",
     "url": "https://rejax.io/",
     "description": "Reverse AJAX service to notify clients",
@@ -7647,7 +7614,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "RubyGems",
     "url": "https://guides.rubygems.org/rubygems-org-api/",
     "description": "Ruby gem metadata, versions, dependencies and search",
@@ -7680,7 +7647,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "ScraperApi",
     "url": "https://www.scraperapi.com",
     "description": "Easily build scalable web scrapers",
@@ -7801,7 +7768,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "SegmentLite",
     "url": "https://segmentlite-api-dfru.fly.dev",
     "description": "Lightweight event routing and webhook fan-out API alternative to Segment",
@@ -7812,7 +7779,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "seodata",
     "url": "https://www.seodata.dev/",
     "description": "Keyword search volume, CPC and competition by country, no key needed",
@@ -7823,7 +7790,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Serialif Color",
     "url": "https://color.serialif.com/",
     "description": "Color conversion, complementary, grayscale and contrasted text",
@@ -7856,7 +7823,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "serpstack",
     "url": "https://serpstack.com/",
     "description": "Real-Time & Accurate Google Search Results API",
@@ -7878,7 +7845,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Sheetsu",
     "url": "https://sheetsu.com/",
     "description": "Easy google sheets integration",
@@ -7922,7 +7889,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "SHOUTCLOUD",
     "url": "http://shoutcloud.io/",
     "description": "ALL-CAPS AS A SERVICE",
@@ -7999,7 +7966,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "SonarQube",
     "url": "https://sonarcloud.io/web_api",
     "description": "SonarQube REST APIs to detect bugs, code smells & security vulnerabilities",
@@ -8010,7 +7977,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "StackExchange",
     "url": "https://api.stackexchange.com/",
     "description": "Q&A forum for developers",
@@ -8021,7 +7988,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Statically",
     "url": "https://statically.io/",
     "description": "A free CDN for developers",
@@ -8032,7 +7999,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Stophy",
     "url": "https://docs.stophy.dev",
     "description": "One API to search the web, read what people say, and look up products, places, jobs and homes",
@@ -8043,7 +8010,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Supportivekoala",
     "url": "https://developers.supportivekoala.com/",
     "description": "Autogenerate images with template",
@@ -8054,7 +8021,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "SuprSend",
     "url": "https://docs.suprsend.com/reference/overview",
     "description": "Multi-channel notifications: workflows, templates and preferences for email, SMS, push and in-app",
@@ -8065,7 +8032,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Suprsonic",
     "url": "https://suprsonic.ai",
     "description": "Unified agent API: search, scrape, enrich, image gen, TTS, STT, messaging. One key, 20+ capabilities",
@@ -8076,7 +8043,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Talordata",
     "url": "https://docs.talordata.com/",
     "description": "SERP data from major search engines with a free trial",
@@ -8098,7 +8065,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Thunder Client",
     "url": "https://www.thunderclient.com/",
     "description": "API testing tool",
@@ -8131,7 +8098,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "TimeFoo",
     "url": "https://time.foo/api/",
     "description": "Current time, timestamp format conversion and IANA time zone conversion, no key needed",
@@ -8153,7 +8120,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Timezones",
     "url": "https://timezones.in/api",
     "description": "Time now, conversions and DST changes for every IANA time zone, no key needed",
@@ -8197,7 +8164,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "TradingAIHub",
     "url": "https://tradingaihub.com/developers/",
     "description": "Directory of finance and trading AI tools (MCP servers, agent skills, APIs), re-checked weekly",
@@ -8208,7 +8175,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Tyk",
     "url": "https://tyk.io/open-source-api-gateway/",
     "description": "Api and service management platform",
@@ -8230,7 +8197,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Unique.domains",
     "url": "https://unique.domains/api",
     "description": "Analyse any domain name in depth and search 34 million one-word names for the right one to buy",
@@ -8274,7 +8241,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Vornamencheck",
     "url": "https://vornamencheck.de/#api",
     "description": "Gender probability for a first name, optionally per country; documentation in German",
@@ -8296,7 +8263,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Wandbox",
     "url": "https://github.com/melpon/wandbox/blob/master/kennel2/API.rst",
     "description": "Code compiler supporting 35+ languages mentioned at wandbox.org",
@@ -8307,7 +8274,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Web Metadata & Contact Extractor",
     "url": "https://rapidapi.com/josejuanjocoding/api/web-metadata-and-contact-extractor",
     "description": "Extract SEO metadata, contact emails, social links, and tech stack (<200ms)",
@@ -8318,7 +8285,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "Webclaw",
     "url": "https://webclaw.io/docs/api",
     "description": "Web content extraction for LLMs with scrape, crawl, search, and summarize",
@@ -8340,7 +8307,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "WeInc",
     "url": "https://my.we.inc/docs/api",
     "description": "AI website builder: manage clients, website projects, templates and webhooks",
@@ -8362,7 +8329,7 @@
   {
     "category": "Development",
     "sub_category": "APIs & Developer Tooling",
-    "sub_sub_category": "Sandboxes, Testing & SDK Helpers",
+    "sub_sub_category": "Sandboxes, Search & SDK Helpers",
     "name": "XLSX Inspector",
     "url": "https://api.lifestep.io",
     "description": "Inspect XLSX/XLSM structure: sheets, formulas, macros and external links",
@@ -8582,7 +8549,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "AgentPay Doc Tools",
     "url": "https://agentpay-tools.agentpay-apis.workers.dev",
     "description": "PDF to text, RSS/Atom/JSON feeds to JSON and sitemaps to URL lists, paid per call via x402",
@@ -8626,7 +8593,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "apilayer pdflayer",
     "url": "https://pdflayer.com",
     "description": "HTML/URL to PDF",
@@ -8647,8 +8614,8 @@
   },
   {
     "category": "Documents & Productivity",
-    "sub_category": "Workplace Productivity",
-    "sub_sub_category": "Workflow & Collaboration Tools",
+    "sub_category": "Document Authoring",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "Assinafy",
     "url": "https://api.assinafy.com.br/v1/docs",
     "description": "Brazilian e-signature API with a free plan",
@@ -8703,7 +8670,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "Cloudmersive Document and Data Conversion",
     "url": "https://cloudmersive.com/convert-api",
     "description": "HTML/URL to PDF/PNG, Office documents to PDF, image conversion",
@@ -8747,7 +8714,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "CraftMyPDF",
     "url": "https://craftmypdf.com",
     "description": "Generate PDF documents from templates with a drop-and-drop editor and a simple API",
@@ -8769,7 +8736,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "DocSpring",
     "url": "https://docspring.com/docs/api/",
     "description": "Fill PDF forms, generate PDFs and Word documents, and collect e-signatures. Free plan",
@@ -8780,7 +8747,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "DocStruct",
     "url": "https://docstruct.pages.dev",
     "description": "AI extraction of invoices, receipts, bank statements & contracts into structured JSON/CSV",
@@ -8791,7 +8758,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "EditPDF Tools",
     "url": "https://editpdf.tools/compress-pdf-api",
     "description": "Compress PDF files over HTTPS with 3 quality levels. Free tier: 30 files/month, up to 10 MB",
@@ -8802,7 +8769,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "Emboss",
     "url": "https://getemboss.ai/docs",
     "description": "Make PDF forms fillable, fill them from JSON or documents, and read filled forms back",
@@ -8824,7 +8791,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "FaturaPDF",
     "url": "https://rapidapi.com/leosanchees2014/api/brazilian-invoice-receipt-pdf-api-cpf-cnpj",
     "description": "Generate Brazilian invoice/receipt PDFs with checksum-validated CPF/CNPJ and PIX QR",
@@ -8835,7 +8802,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "flatmark",
     "url": "https://flatmark.dev/docs",
     "description": "Convert PDF, Word, PowerPoint, Excel and HTML documents to Markdown for RAG and agents",
@@ -8857,7 +8824,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "Formfeed",
     "url": "https://docs.formfeed.dev/api/overview",
     "description": "Render PDFs and images from HTML (Jinja2, Liquid, Handlebars) or Word templates, with a free tier",
@@ -8868,7 +8835,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "FynePDF",
     "url": "https://fynepdf.com/developers/docs",
     "description": "Compress, convert, OCR, redact, merge, split and generate PDFs, and read them with AI",
@@ -8879,7 +8846,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "Html2PDF",
     "url": "https://html2pdf.app/",
     "description": "HTML/URL to PDF",
@@ -8890,7 +8857,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "iLovePDF",
     "url": "https://developer.ilovepdf.com/",
     "description": "Convert, merge, split, extract text and add page numbers for PDFs. Free for 250 documents/month",
@@ -8912,7 +8879,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "KaijuConverter",
     "url": "https://kaijuconverter.com/api-docs",
     "description": "Convert 201+ file formats, OCR, PDF/A & exact KB compression",
@@ -8923,7 +8890,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "makesPDF",
     "url": "https://makespdf.com/docs/api",
     "description": "Render Markdown or data-filled templates to accessible PDF/UA-1 and PDF/A-2A PDFs; free tier",
@@ -8956,7 +8923,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "MiConvert",
     "url": "https://miconvert.com/en/api-docs#marketplace",
     "description": "File conversion for 140+ formats incl. 3D/CAD (STEP, IGES, STL), OFD to PDF and WEM; free tier",
@@ -8989,7 +8956,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "OCR.Space",
     "url": "https://ocr.space/ocrapi",
     "description": "OCR text extraction from images and PDFs with a free tier",
@@ -9000,7 +8967,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "Optiic",
     "url": "https://optiic.dev",
     "description": "OCR that extracts text from images and PDFs, with optional translation of the result",
@@ -9010,8 +8977,8 @@
   },
   {
     "category": "Documents & Productivity",
-    "sub_category": "Workplace Productivity",
-    "sub_sub_category": "Workflow & Collaboration Tools",
+    "sub_category": "Document Authoring",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "PandaDoc",
     "url": "https://developers.pandadoc.com",
     "description": "DocGen and eSignatures API",
@@ -9022,7 +8989,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "PDFDispatch",
     "url": "https://docs.pdfdispatch.com/",
     "description": "HTML, URLs, Markdown and Office files to PDF, plus merge, split and PDF/A. EU-hosted, free tier",
@@ -9033,7 +9000,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "PDFFleet",
     "url": "https://pdffleet.com",
     "description": "HTML and URL to PDF API with templates and a free tier",
@@ -9044,7 +9011,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "PDFMint",
     "url": "https://pdf.mintapis.com/docs",
     "description": "HTML, Markdown or a URL to PDF or PNG, with a no-key demo endpoint and a free tier",
@@ -9055,7 +9022,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "pdfrender",
     "url": "https://pdfrender.dev/docs",
     "description": "HTML and CSS to PDF with page headers, footers and page numbers, no headless browser",
@@ -9066,7 +9033,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "PenlyDoc",
     "url": "https://penlydoc.com/docs",
     "description": "EU e-signature API: templates, embedded signing page, webhooks and sealed PDFs; free tier",
@@ -9099,7 +9066,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "PolyDoc",
     "url": "https://polydoc.tech",
     "description": "HTML/URL to PDF and screenshots, plus Factur-X/ZUGFeRD e-invoices; free tier",
@@ -9110,7 +9077,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "PrexView",
     "url": "https://prexview.com",
     "description": "Data from XML or JSON to PDF, HTML or Image",
@@ -9121,7 +9088,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "PrintSocket",
     "url": "https://www.printsocket.com/docs",
     "description": "Send PDFs, ZPL labels and ESC/POS receipts to your own printers from any language; free tier",
@@ -9132,7 +9099,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "Renderly",
     "url": "https://renderlyapi.com",
     "description": "HTML to PDF conversion API built on Chromium",
@@ -9143,7 +9110,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "Rendex",
     "url": "https://rendex.dev",
     "description": "Render HTML, Markdown, or URLs to PNG/JPEG/WebP/PDF, with extraction and templating",
@@ -9154,7 +9121,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "Restpack",
     "url": "https://restpack.io/",
     "description": "Provides screenshot, HTML to PDF and content extraction APIs",
@@ -9176,7 +9143,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "Sahifa",
     "url": "https://sahifa.dev/en/docs",
     "description": "HTML/URL to PDF and screenshots with Arabic and right-to-left support; free tier",
@@ -9209,7 +9176,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "TexToolsAI",
     "url": "https://texttoolsai.org",
     "description": "Convert Markdown to sanitized HTML",
@@ -9252,8 +9219,8 @@
   },
   {
     "category": "Documents & Productivity",
-    "sub_category": "Workplace Productivity",
-    "sub_sub_category": "Workflow & Collaboration Tools",
+    "sub_category": "Document Authoring",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "staffSign",
     "url": "https://staffsign.de/docs",
     "description": "Digital employment contract API with QES/eIDAS support for HR and staffing",
@@ -9264,7 +9231,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "Thirds",
     "url": "https://thirds.ai/docs/api",
     "description": "Create branded PDFs and images from HTML or reusable templates",
@@ -9319,7 +9286,7 @@
   {
     "category": "Documents & Productivity",
     "sub_category": "Document Authoring",
-    "sub_sub_category": "Docs, Spreadsheets & Note-Taking",
+    "sub_sub_category": "Docs, PDFs, E-Sign & Notes",
     "name": "Zero Retention PDF",
     "url": "https://xeropdf.com",
     "description": "Zero-retention HTML to PDF conversion",
@@ -9330,7 +9297,7 @@
   {
     "category": "Email",
     "sub_category": "Inbox & Mail Management",
-    "sub_sub_category": "IMAP/Webmail & Parsing",
+    "sub_sub_category": "Validation, Parsing & Webmail",
     "name": "mailboxlayer",
     "url": "https://mailboxlayer.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers",
     "description": "Email address validation",
@@ -9352,7 +9319,7 @@
   {
     "category": "Email",
     "sub_category": "Inbox & Mail Management",
-    "sub_sub_category": "IMAP/Webmail & Parsing",
+    "sub_sub_category": "Validation, Parsing & Webmail",
     "name": "AGPC Domain Check",
     "url": "https://guild.tradeuniquecapital.com/api",
     "description": "Check a domain's SPF, DKIM, DMARC and MX with a graded shareable report",
@@ -9363,7 +9330,7 @@
   {
     "category": "Email",
     "sub_category": "Inbox & Mail Management",
-    "sub_sub_category": "IMAP/Webmail & Parsing",
+    "sub_sub_category": "Validation, Parsing & Webmail",
     "name": "anon.li",
     "url": "https://anon.li/docs/api",
     "description": "Create and manage anonymous email aliases, forwarding recipients and custom domains",
@@ -9407,7 +9374,7 @@
   {
     "category": "Email",
     "sub_category": "Inbox & Mail Management",
-    "sub_sub_category": "IMAP/Webmail & Parsing",
+    "sub_sub_category": "Validation, Parsing & Webmail",
     "name": "Cloudmersive Validate",
     "url": "https://cloudmersive.com/validate-api",
     "description": "Validate email addresses, phone numbers, VAT numbers and domain names",
@@ -9451,7 +9418,7 @@
   {
     "category": "Email",
     "sub_category": "Inbox & Mail Management",
-    "sub_sub_category": "IMAP/Webmail & Parsing",
+    "sub_sub_category": "Validation, Parsing & Webmail",
     "name": "DropMail",
     "url": "https://dropmail.me/api/#live-demo",
     "description": "GraphQL API for creating and managing ephemeral e-mail inboxes",
@@ -9484,7 +9451,7 @@
   {
     "category": "Email",
     "sub_category": "Inbox & Mail Management",
-    "sub_sub_category": "IMAP/Webmail & Parsing",
+    "sub_sub_category": "Validation, Parsing & Webmail",
     "name": "Email Validation",
     "url": "https://www.abstractapi.com/email-verification-validation-api",
     "description": "Validate email addresses for deliverability and spam",
@@ -9517,7 +9484,7 @@
   {
     "category": "Email",
     "sub_category": "Inbox & Mail Management",
-    "sub_sub_category": "IMAP/Webmail & Parsing",
+    "sub_sub_category": "Validation, Parsing & Webmail",
     "name": "EVA",
     "url": "https://eva.pingutil.com/",
     "description": "Validate email addresses",
@@ -9539,7 +9506,7 @@
   {
     "category": "Email",
     "sub_category": "Inbox & Mail Management",
-    "sub_sub_category": "IMAP/Webmail & Parsing",
+    "sub_sub_category": "Validation, Parsing & Webmail",
     "name": "ImprovMX",
     "url": "https://improvmx.com/api",
     "description": "API for free email forwarding service",
@@ -9561,7 +9528,7 @@
   {
     "category": "Email",
     "sub_category": "Inbox & Mail Management",
-    "sub_sub_category": "IMAP/Webmail & Parsing",
+    "sub_sub_category": "Validation, Parsing & Webmail",
     "name": "Kickbox",
     "url": "https://open.kickbox.com/",
     "description": "Email verification API",
@@ -9583,7 +9550,7 @@
   {
     "category": "Email",
     "sub_category": "Inbox & Mail Management",
-    "sub_sub_category": "IMAP/Webmail & Parsing",
+    "sub_sub_category": "Validation, Parsing & Webmail",
     "name": "mail.gw",
     "url": "https://docs.mail.gw",
     "description": "10 Minute Mail",
@@ -9605,7 +9572,7 @@
   {
     "category": "Email",
     "sub_category": "Inbox & Mail Management",
-    "sub_sub_category": "IMAP/Webmail & Parsing",
+    "sub_sub_category": "Validation, Parsing & Webmail",
     "name": "MailboxValidator",
     "url": "https://www.mailboxvalidator.com/api-email-free",
     "description": "Validate email address to improve deliverability",
@@ -9660,7 +9627,7 @@
   {
     "category": "Email",
     "sub_category": "Inbox & Mail Management",
-    "sub_sub_category": "IMAP/Webmail & Parsing",
+    "sub_sub_category": "Validation, Parsing & Webmail",
     "name": "MailMint",
     "url": "https://mailmint.app.mintapis.com/docs",
     "description": "Parse inbound emails into JSON fields you define, each with a confidence score and evidence",
@@ -9682,7 +9649,7 @@
   {
     "category": "Email",
     "sub_category": "Inbox & Mail Management",
-    "sub_sub_category": "IMAP/Webmail & Parsing",
+    "sub_sub_category": "Validation, Parsing & Webmail",
     "name": "MailSenpai DNS Check",
     "url": "https://en.mailsenpai.com/dns-check-api/",
     "description": "Check a domain's SPF, DKIM, DMARC and MX records and get what to fix, with the values to publish",
@@ -9737,7 +9704,7 @@
   {
     "category": "Email",
     "sub_category": "Inbox & Mail Management",
-    "sub_sub_category": "IMAP/Webmail & Parsing",
+    "sub_sub_category": "Validation, Parsing & Webmail",
     "name": "PostStack",
     "url": "https://poststack.dev/docs",
     "description": "EU-hosted email API for transactional and marketing email, with contacts, broadcasts, and analytics",
@@ -9803,7 +9770,7 @@
   {
     "category": "Email",
     "sub_category": "Inbox & Mail Management",
-    "sub_sub_category": "IMAP/Webmail & Parsing",
+    "sub_sub_category": "Validation, Parsing & Webmail",
     "name": "Sequenzy",
     "url": "https://docs.sequenzy.com",
     "description": "Email campaigns, subscribers and transactional email with 2,500 free emails/month",
@@ -9880,7 +9847,7 @@
   {
     "category": "Email",
     "sub_category": "Inbox & Mail Management",
-    "sub_sub_category": "IMAP/Webmail & Parsing",
+    "sub_sub_category": "Validation, Parsing & Webmail",
     "name": "Verifier",
     "url": "https://verifier.meetchopra.com/docs#/",
     "description": "Verifies that a given email is real",
@@ -9913,7 +9880,7 @@
   {
     "category": "Email",
     "sub_category": "Inbox & Mail Management",
-    "sub_sub_category": "IMAP/Webmail & Parsing",
+    "sub_sub_category": "Validation, Parsing & Webmail",
     "name": "ZeroBounce",
     "url": "https://www.zerobounce.net/docs/",
     "description": "Validate and score email addresses, find business emails and check recent inbox activity",
@@ -10639,7 +10606,7 @@
   {
     "category": "Finance",
     "sub_category": "Equities, Options & Market Data",
-    "sub_sub_category": "Stock Quotes, OHLC & SEC Filings",
+    "sub_sub_category": "Real-Time & Historical Quotes",
     "name": "Arkleon",
     "url": "https://arkleon.com",
     "description": "Point-in-time SEC EDGAR fundamentals over /v1",
@@ -10649,8 +10616,8 @@
   },
   {
     "category": "Finance",
-    "sub_category": "Banking & Open Finance",
-    "sub_sub_category": "Account Aggregation & Bank Codes",
+    "sub_category": "Equities, Options & Market Data",
+    "sub_sub_category": "Real-Time & Historical Quotes",
     "name": "Banking Access Index",
     "url": "https://www.globalsolo.global/data/banking-access-index",
     "description": "Which US business banking providers accept founders by country of residence, with sources",
@@ -10661,7 +10628,7 @@
   {
     "category": "Finance",
     "sub_category": "Equities, Options & Market Data",
-    "sub_sub_category": "Stock Quotes, OHLC & SEC Filings",
+    "sub_sub_category": "Real-Time & Historical Quotes",
     "name": "BriefTape",
     "url": "https://brieftape.com",
     "description": "Real-time AI-summarized SEC filings, Fed, FDA and BLS data, ticker-tagged",
@@ -10683,7 +10650,7 @@
   {
     "category": "Finance",
     "sub_category": "Macroeconomics & Central Banks",
-    "sub_sub_category": "GDP, Rates & Economic Indicators",
+    "sub_sub_category": "Global Economic Indicators",
     "name": "Degenscan Intel Macro",
     "url": "https://intel.degenscan.io/docs",
     "description": "U.S. Treasury auctions, stablecoin supply, Brazil crypto-dollar premium vs BCB PTAX; free trial key",
@@ -10693,8 +10660,8 @@
   },
   {
     "category": "Finance",
-    "sub_category": "Financial Data & Analytics",
-    "sub_sub_category": "Market Feeds & Portfolio Tools",
+    "sub_category": "Equities, Options & Market Data",
+    "sub_sub_category": "Real-Time & Historical Quotes",
     "name": "Drillr",
     "url": "https://drillr.ai/docs/api",
     "description": "Fundamentals, filings, earnings, ownership and events for US, China and Japan equities",
@@ -10704,8 +10671,8 @@
   },
   {
     "category": "Finance",
-    "sub_category": "Financial Data & Analytics",
-    "sub_sub_category": "Market Feeds & Portfolio Tools",
+    "sub_category": "Equities, Options & Market Data",
+    "sub_sub_category": "Real-Time & Historical Quotes",
     "name": "Duceus",
     "url": "https://duceusapi.com/docs",
     "description": "Insider (PDMR) trades and major shareholdings from EU, EEA and UK registers, in one schema",
@@ -10716,7 +10683,7 @@
   {
     "category": "Finance",
     "sub_category": "Macroeconomics & Central Banks",
-    "sub_sub_category": "GDP, Rates & Economic Indicators",
+    "sub_sub_category": "Global Economic Indicators",
     "name": "EconPulse",
     "url": "https://econpulse.io",
     "description": "Live economic data — CPI, PPI, energy, treasury rates, BTC premium",
@@ -10727,7 +10694,7 @@
   {
     "category": "Finance",
     "sub_category": "Equities, Options & Market Data",
-    "sub_sub_category": "Stock Quotes, OHLC & SEC Filings",
+    "sub_sub_category": "Real-Time & Historical Quotes",
     "name": "EOD Historical Data",
     "url": "https://eodhd.com/",
     "description": "Real-time and historical stock market data with 150+ exchanges",
@@ -10738,7 +10705,7 @@
   {
     "category": "Finance",
     "sub_category": "Payments & Billing",
-    "sub_sub_category": "Gateways, Checkout & Tax APIs",
+    "sub_sub_category": "Gateways, Checkout & UPI",
     "name": "EstimateTax",
     "url": "https://estimatetax.net/api/",
     "description": "US federal, state and local income tax calculation for 2026, with the source of every figure",
@@ -10749,7 +10716,7 @@
   {
     "category": "Finance",
     "sub_category": "Equities, Options & Market Data",
-    "sub_sub_category": "Stock Quotes, OHLC & SEC Filings",
+    "sub_sub_category": "Real-Time & Historical Quotes",
     "name": "Filingrail",
     "url": "https://rapidapi.com/hudson-enterprises-llc-hudson-enterprises-llc-default/api/filingrail",
     "description": "SEC EDGAR filings, XBRL financials, Form 4 insider trades, 8-K events and 13F holdings",
@@ -10760,7 +10727,7 @@
   {
     "category": "Finance",
     "sub_category": "Payments & Billing",
-    "sub_sub_category": "Gateways, Checkout & Tax APIs",
+    "sub_sub_category": "Gateways, Checkout & UPI",
     "name": "Finance Clearly Tax Rates",
     "url": "https://financeclearly.com/tax-rates-api/",
     "description": "Current UK and US tax rates, allowances and thresholds",
@@ -10782,7 +10749,7 @@
   {
     "category": "Finance",
     "sub_category": "Macroeconomics & Central Banks",
-    "sub_sub_category": "GDP, Rates & Economic Indicators",
+    "sub_sub_category": "Global Economic Indicators",
     "name": "Grizzly Bulls",
     "url": "https://grizzlybulls.com/economic-data-api",
     "description": "U.S. GDP, CPI, unemployment, and payroll history",
@@ -10837,7 +10804,7 @@
   {
     "category": "Finance",
     "sub_category": "Payments & Billing",
-    "sub_sub_category": "Gateways, Checkout & Tax APIs",
+    "sub_sub_category": "Gateways, Checkout & UPI",
     "name": "Klarna",
     "url": "https://docs.klarna.com/klarna-payments/",
     "description": "Klarna payment and shopping service",
@@ -10870,7 +10837,7 @@
   {
     "category": "Finance",
     "sub_category": "Equities, Options & Market Data",
-    "sub_sub_category": "Stock Quotes, OHLC & SEC Filings",
+    "sub_sub_category": "Real-Time & Historical Quotes",
     "name": "Live SEC Form 4 Insider Trades",
     "url": "https://rapidapi.com/crisp-point-studio-crisp-point-studio-default/api/live-sec-form-4-insider-trades",
     "description": "Latest SEC Form 4 insider trading filings from EDGAR, by ticker or market-wide",
@@ -10892,7 +10859,7 @@
   {
     "category": "Finance",
     "sub_category": "Payments & Billing",
-    "sub_sub_category": "Gateways, Checkout & Tax APIs",
+    "sub_sub_category": "Gateways, Checkout & UPI",
     "name": "Nigeria PAYE",
     "url": "https://www.orionsoftlimited.com/developers",
     "description": "Nigerian income tax (PAYE) and take-home pay under the Nigeria Tax Act 2025",
@@ -10913,8 +10880,8 @@
   },
   {
     "category": "Finance",
-    "sub_category": "Financial Data & Analytics",
-    "sub_sub_category": "Market Feeds & Portfolio Tools",
+    "sub_category": "Equities, Options & Market Data",
+    "sub_sub_category": "Real-Time & Historical Quotes",
     "name": "Nubra",
     "url": "https://nubra.io/products/api/docs/",
     "description": "Indian broker API: orders, quotes, historical data, option chains with Greeks and live feeds",
@@ -10924,8 +10891,8 @@
   },
   {
     "category": "Finance",
-    "sub_category": "Payments & Billing",
-    "sub_sub_category": "Gateways, Checkout & Tax APIs",
+    "sub_category": "Equities, Options & Market Data",
+    "sub_sub_category": "Real-Time & Historical Quotes",
     "name": "Numbers, Singapore",
     "url": "https://numbers.sg/developers/",
     "description": "Singapore SORA, T-bills, COE, CPF, tax and SGD exchange rates, each with its source and date",
@@ -10969,7 +10936,7 @@
   {
     "category": "Finance",
     "sub_category": "Equities, Options & Market Data",
-    "sub_sub_category": "Stock Quotes, OHLC & SEC Filings",
+    "sub_sub_category": "Real-Time & Historical Quotes",
     "name": "Quotelinks SEC Fundamentals",
     "url": "https://www.quotelinks.com/api/sec-fundamentals/",
     "description": "Standardized financial statements, profiles and filings for 21,000+ companies from SEC EDGAR",
@@ -12156,17 +12123,6 @@
   },
   {
     "category": "Games & Comics",
-    "sub_category": "Trading Card & Monster Games",
-    "sub_sub_category": "Pokémon, MTG & Collectible Cards",
-    "name": "Master Setter",
-    "url": "https://api.master-setter.com",
-    "description": "Pokémon TCG cards and sets in 14 languages, with every printing and variant",
-    "auth": "apiKey",
-    "https": "Yes",
-    "cors": "Yes"
-  },
-  {
-    "category": "Games & Comics",
     "sub_category": "Esports & PC/Console Games",
     "sub_sub_category": "Player Stats, Matches & Storefronts",
     "name": "Minecraft Server Status",
@@ -12839,7 +12795,7 @@
   {
     "category": "Geocoding",
     "sub_category": "Geographic Boundaries & Elevation",
-    "sub_sub_category": "Countries, Cities & Terrain",
+    "sub_sub_category": "Countries, Cities & Parcels",
     "name": "administrative-divisons-db",
     "url": "https://github.com/kamikazechaser/administrative-divisions-db",
     "description": "Get all administrative divisions of a country",
@@ -12905,7 +12861,7 @@
   {
     "category": "Geocoding",
     "sub_category": "Geographic Boundaries & Elevation",
-    "sub_sub_category": "Countries, Cities & Terrain",
+    "sub_sub_category": "Countries, Cities & Parcels",
     "name": "Battuta",
     "url": "http://battuta.medunes.net",
     "description": "A (country/region/city) in-cascade location API",
@@ -12982,7 +12938,7 @@
   {
     "category": "Geocoding",
     "sub_category": "Geographic Boundaries & Elevation",
-    "sub_sub_category": "Countries, Cities & Terrain",
+    "sub_sub_category": "Countries, Cities & Parcels",
     "name": "CitySDK",
     "url": "http://www.citysdk.eu/citysdk-toolkit/",
     "description": "Open APIs for select European cities",
@@ -13004,7 +12960,7 @@
   {
     "category": "Geocoding",
     "sub_category": "Geographic Boundaries & Elevation",
-    "sub_sub_category": "Countries, Cities & Terrain",
+    "sub_sub_category": "Countries, Cities & Parcels",
     "name": "CountryStateCity",
     "url": "https://countrystatecity.in/",
     "description": "World countries, states, regions, provinces, cities & towns in JSON, SQL, XML, YAML, & CSV format",
@@ -13125,7 +13081,7 @@
   {
     "category": "Geocoding",
     "sub_category": "Geographic Boundaries & Elevation",
-    "sub_sub_category": "Countries, Cities & Terrain",
+    "sub_sub_category": "Countries, Cities & Parcels",
     "name": "GeoDataSource",
     "url": "https://www.geodatasource.com/web-service",
     "description": "Geocoding of city name by using latitude and longitude coordinates",
@@ -13136,7 +13092,7 @@
   {
     "category": "Geocoding",
     "sub_category": "Geographic Boundaries & Elevation",
-    "sub_sub_category": "Countries, Cities & Terrain",
+    "sub_sub_category": "Countries, Cities & Parcels",
     "name": "GeoDB Cities",
     "url": "http://geodb-cities-api.wirefreethought.com/",
     "description": "Get global city, region, and country data",
@@ -13147,7 +13103,7 @@
   {
     "category": "Geocoding",
     "sub_category": "Geographic Boundaries & Elevation",
-    "sub_sub_category": "Countries, Cities & Terrain",
+    "sub_sub_category": "Countries, Cities & Parcels",
     "name": "GeographQL",
     "url": "https://geographql.netlify.app",
     "description": "A Country, State, and City GraphQL API",
@@ -13235,7 +13191,7 @@
   {
     "category": "Geocoding",
     "sub_category": "Geographic Boundaries & Elevation",
-    "sub_sub_category": "Countries, Cities & Terrain",
+    "sub_sub_category": "Countries, Cities & Parcels",
     "name": "Graph Countries",
     "url": "https://github.com/lennertVanSever/graphcountries",
     "description": "Country-related data like currencies, languages, flags, regions+subregions and bordering countries",
@@ -13719,7 +13675,7 @@
   {
     "category": "Geocoding",
     "sub_category": "Geographic Boundaries & Elevation",
-    "sub_sub_category": "Countries, Cities & Terrain",
+    "sub_sub_category": "Countries, Cities & Parcels",
     "name": "Open Topo Data",
     "url": "https://www.opentopodata.org",
     "description": "Elevation and ocean depth for a latitude and longitude",
@@ -13752,7 +13708,7 @@
   {
     "category": "Geocoding",
     "sub_category": "Geographic Boundaries & Elevation",
-    "sub_sub_category": "Countries, Cities & Terrain",
+    "sub_sub_category": "Countries, Cities & Parcels",
     "name": "openrouteservice.org",
     "url": "https://openrouteservice.org/",
     "description": "Directions, POIs, isochrones, geocoding (+reverse), elevation, and more",
@@ -13939,7 +13895,7 @@
   {
     "category": "Geocoding",
     "sub_category": "Geographic Boundaries & Elevation",
-    "sub_sub_category": "Countries, Cities & Terrain",
+    "sub_sub_category": "Countries, Cities & Parcels",
     "name": "Rwanda Locations",
     "url": "https://rapidapi.com/victorkarangwa4/api/rwanda",
     "description": "Rwanda Provences, Districts, Cities, Capital City, Sector, cells, villages and streets",
@@ -13961,7 +13917,7 @@
   {
     "category": "Geocoding",
     "sub_category": "Geographic Boundaries & Elevation",
-    "sub_sub_category": "Countries, Cities & Terrain",
+    "sub_sub_category": "Countries, Cities & Parcels",
     "name": "SLF",
     "url": "https://github.com/slftool/slftool.github.io/blob/master/API.md",
     "description": "German city, country, river, database",
@@ -15775,8 +15731,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "BabyData",
     "url": "https://babydata.co.uk/api/",
     "description": "UK pregnancy due date, ovulation and Statutory Maternity Pay calculators",
@@ -15786,8 +15742,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "CheckWaitingTimes",
     "url": "https://checkwaitingtimes.co.uk/developers",
     "description": "NHS England waiting times by hospital and area: planned care, A&E with live waits, scans, ambulances",
@@ -15797,8 +15753,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "CMS.gov",
     "url": "https://data.cms.gov/provider-data/",
     "description": "Access to the data from the CMS - medicare.gov",
@@ -15962,8 +15918,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "Cure Cancer With AI",
     "url": "https://www.curecancerwithai.com/developers",
     "description": "Oncology research, clinical trials, FDA approvals, news, and MAMMAL predictions",
@@ -15973,8 +15929,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "DailyMed",
     "url": "https://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm",
     "description": "FDA drug labeling and package insert information",
@@ -15995,8 +15951,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "DeepDNA",
     "url": "https://deepdna.ai/docs/",
     "description": "Cited gene, variant and CPIC drug-gene lookups for developers and AI agents",
@@ -16006,8 +15962,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "Edamam",
     "url": "https://developer.edamam.com/",
     "description": "Food and nutrition data API with recipe search",
@@ -16017,8 +15973,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "ERstat",
     "url": "https://erstat.ca/developers",
     "description": "Live Canadian emergency room closures and service disruptions, by province",
@@ -16028,8 +15984,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "FDA Recalls",
     "url": "https://rapidapi.com/crisp-point-studio-crisp-point-studio-default/api/live-fda-product-food-recalls",
     "description": "Latest FDA food, drug and product recall notices as JSON with keyword search",
@@ -16039,8 +15995,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "FertilityClinics",
     "url": "https://fertilityclinics.fyi/developers",
     "description": "US fertility and IVF clinics built from CDC public data",
@@ -16050,8 +16006,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "FindSaunaPlunge",
     "url": "https://findsaunaplunge.com/api/",
     "description": "US cold plunge and sauna venues with dated, source-quoted temperatures and prices",
@@ -16061,8 +16017,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "FoodData Central",
     "url": "https://fdc.nal.usda.gov/",
     "description": "National Nutrient Database for Standard Reference",
@@ -16072,8 +16028,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "Healthcare.gov",
     "url": "https://www.healthcare.gov/developers/",
     "description": "Educational content about the US Health Insurance Marketplace",
@@ -16083,8 +16039,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "Humanitarian Data Exchange",
     "url": "https://data.humdata.org/",
     "description": "Humanitarian Data Exchange (HDX) is open platform for sharing data across crises and organisations",
@@ -16094,8 +16050,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "Infermedica",
     "url": "https://developer.infermedica.com/docs/",
     "description": "NLP based symptom checker and patient triage API for health diagnosis from text",
@@ -16116,8 +16072,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "Lexigram",
     "url": "https://docs.lexigram.io/",
     "description": "NLP that extracts mentions of clinical concepts from text, gives access to clinical ontology",
@@ -16127,8 +16083,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "Longevity World Cup",
     "url": "https://longevityworldcup.com/api/data/athletes",
     "description": "Public biological age competition data with biomarkers and rankings",
@@ -16138,8 +16094,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "Makeup",
     "url": "http://makeup-api.herokuapp.com/",
     "description": "Makeup Information",
@@ -16149,8 +16105,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "MedlinePlus Genetics",
     "url": "https://medlineplus.gov/about/developers/geneticsdatafilesapi/",
     "description": "Genetic conditions, genes, chromosomes and mtDNA data",
@@ -16160,8 +16116,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "Meducate",
     "url": "https://meducateapi.com/docs",
     "description": "Structured MedlinePlus health topics with ICD-11 codes",
@@ -16171,8 +16127,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "MyVaccination",
     "url": "https://documenter.getpostman.com/view/16605343/Tzm8GG7u",
     "description": "Vaccination data for Malaysia",
@@ -16182,8 +16138,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "NHS Health A-Z",
     "url": "https://digital.nhs.uk/developer/api-catalogue/health-a-to-z",
     "description": "NHS conditions, medicines and guidance",
@@ -16193,8 +16149,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "NPI Lookup",
     "url": "https://dataandapis.com/apis/healthcare-providers",
     "description": "Search 9.4M US healthcare providers by NPI, name, taxonomy or location from NPPES data",
@@ -16204,8 +16160,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "NPPES",
     "url": "https://npiregistry.cms.hhs.gov/registry/help-api",
     "description": "National Plan & Provider Enumeration System, info on healthcare providers registered in US",
@@ -16215,8 +16171,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "Nutritionix",
     "url": "https://developer.nutritionix.com/",
     "description": "Worlds largest verified nutrition database",
@@ -16226,8 +16182,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "OMOPHub",
     "url": "https://docs.omophub.com",
     "description": "Search and map OHDSI OMOP medical vocabularies (SNOMED CT, ICD-10, LOINC, RxNorm)",
@@ -16237,8 +16193,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "Open Data NHS Scotland",
     "url": "https://www.opendata.nhs.scot",
     "description": "Medical reference data and statistics by Public Health Scotland",
@@ -16259,8 +16215,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "Open Targets",
     "url": "https://platform-docs.opentargets.org/",
     "description": "Gene-disease-drug target associations",
@@ -16270,8 +16226,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "openFDA",
     "url": "https://open.fda.gov",
     "description": "Public FDA data about drugs, devices and foods",
@@ -16281,8 +16237,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "Orion Health",
     "url": "https://developer.orionhealth.io/",
     "description": "Medical platform which allows the development of applications for different healthcare scenarios",
@@ -16292,8 +16248,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "Peptide Library",
     "url": "https://peptidelibrary.app/developers/docs",
     "description": "Peptide research profiles, cited studies and regulatory status; vendor prices with a free key",
@@ -16314,8 +16270,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "RxNorm",
     "url": "https://lhncbc.nlm.nih.gov/RxNav/APIs/RxNormAPIs.html",
     "description": "Normalized drug names, RxCUIs and NDC codes",
@@ -16325,8 +16281,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "Stanza DSCSA Verifier",
     "url": "https://stanzaapi.com/tools/pharma-dscsa",
     "description": "Verify FDA DSCSA and EU FMD pharmaceutical serialization barcodes",
@@ -16336,8 +16292,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "Stanza UDI Decoder",
     "url": "https://stanzaapi.com/tools/udi-decoder",
     "description": "Decode and validate FDA GUDID and EU MDR medical device UDI barcodes",
@@ -16347,8 +16303,8 @@
   },
   {
     "category": "Health",
-    "sub_category": "General Medical & Wellness",
-    "sub_sub_category": "Health Datasets",
+    "sub_category": "Clinical & General Health",
+    "sub_sub_category": "Medical Datasets",
     "name": "Urgences Québec",
     "url": "https://sante.handled.tools/api",
     "description": "Hourly emergency room occupancy, stretcher counts and wait times for every hospital in Quebec, Canada",
@@ -16885,9 +16841,9 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "AdapterSpot",
     "url": "https://adapterspot.com/en/api/",
     "description": "Read power adapter labels from a photo: voltage, current, wattage, plug and polarity as JSON",
@@ -16896,9 +16852,9 @@
     "cors": "No"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "AI Agents & MCP Servers",
+    "sub_sub_category": "MCP Registries & Tool Discovery",
     "name": "AI Economics Tools",
     "url": "https://piszczek.pl/tools/api",
     "description": "Token cost, LLM energy, agent-hour and Proof-Adjusted Autonomy calculators by Michał Piszczek",
@@ -16907,9 +16863,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "AI For Thai",
     "url": "https://aiforthai.in.th/index.php",
     "description": "Free Various Thai AI API",
@@ -16918,9 +16874,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "AI Rate Card",
     "url": "https://airatecard.com/docs",
     "description": "Daily-checked AI model API prices from 120+ providers, price history and cost estimates",
@@ -16929,9 +16885,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "AI Stupid Level",
     "url": "https://aistupidlevel.info/api-docs",
     "description": "Benchmark scores, rankings and drift data for major LLM APIs, re-measured on a fixed schedule",
@@ -16940,9 +16896,9 @@
     "cors": "No"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "AnswerLine",
     "url": "https://answerline.dev/docs",
     "description": "ChatGPT, Gemini, Copilot, AI Mode and Google Search/News results as structured JSON",
@@ -16951,7 +16907,7 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "NLP & Text Analytics",
     "sub_sub_category": "Sentiment, Entities & Language Models",
     "name": "Audexum",
@@ -16962,9 +16918,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "Speech & Audio AI",
-    "sub_sub_category": "Transcription & Voice Synthesis",
+    "category": "AI & Machine Learning",
+    "sub_category": "Speech, Audio & Vision",
+    "sub_sub_category": "ASR Transcription & Voice Synthesis",
     "name": "BRAINIALL",
     "url": "https://github.com/fasuizu-br/brainiall-transcription-skill",
     "description": "PT-BR and Spanish audio transcription with diarization and SRT/VTT",
@@ -16973,7 +16929,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "Clarifai",
@@ -16984,7 +16940,7 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "ClipCloud",
@@ -16995,7 +16951,7 @@
     "cors": "No"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "NLP & Text Analytics",
     "sub_sub_category": "Sentiment, Entities & Language Models",
     "name": "Cohere",
@@ -17006,7 +16962,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "Cloudmersive",
@@ -17017,7 +16973,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "NLP & Text Analytics",
     "sub_sub_category": "Sentiment, Entities & Language Models",
     "name": "ContextFetch",
@@ -17028,7 +16984,7 @@
     "cors": "No"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "DeepAI",
@@ -17039,9 +16995,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "Deepcode",
     "url": "https://www.deepcode.ai",
     "description": "AI for code review",
@@ -17050,7 +17006,7 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "NLP & Text Analytics",
     "sub_sub_category": "Sentiment, Entities & Language Models",
     "name": "Dialogflow",
@@ -17061,9 +17017,9 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "DreamThreads",
     "url": "https://mydreamthreads.xyz/dream-interpretation-api",
     "description": "Parse dreams into structured entities, emotions, agency, threat, and outcomes",
@@ -17072,7 +17028,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "Eden AI",
@@ -17083,7 +17039,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "NLP & Text Analytics",
     "sub_sub_category": "Sentiment, Entities & Language Models",
     "name": "EXUDE-API",
@@ -17094,7 +17050,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "NLP & Text Analytics",
     "sub_sub_category": "Sentiment, Entities & Language Models",
     "name": "Fish Audio",
@@ -17105,9 +17061,9 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "AI Agents & MCP Servers",
+    "sub_sub_category": "MCP Registries & Tool Discovery",
     "name": "fixRAgent",
     "url": "https://fixragent.com/docs",
     "description": "Triage a building maintenance photo: asset, urgency, trade to call and a line for the resident",
@@ -17116,9 +17072,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "GEN",
     "url": "https://gen.pro/docs#ai-agents",
     "description": "Creative AI video engineer for ads, AI UGC and microdramas; free editor and social publishing",
@@ -17127,7 +17083,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "GoldBean",
@@ -17138,7 +17094,7 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "Google Gemini",
@@ -17149,9 +17105,9 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "Groq",
     "url": "https://console.groq.com/docs/quickstart",
     "description": "Fast AI inference API with free tier, supports Llama, Mixtral, Gemma models",
@@ -17160,7 +17116,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "Hirak FaceAPI",
@@ -17171,7 +17127,7 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "Hugging Face",
@@ -17182,7 +17138,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "Imagga",
@@ -17193,7 +17149,7 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "Inferdo",
@@ -17204,9 +17160,9 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "InferIndex",
     "url": "https://inferindex.dev/en/api",
     "description": "LLM API prices by provider with conditions, price history and cost estimates",
@@ -17215,7 +17171,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "Irisnet",
@@ -17226,7 +17182,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "NLP & Text Analytics",
     "sub_sub_category": "Sentiment, Entities & Language Models",
     "name": "Jina AI",
@@ -17237,9 +17193,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "Speech & Audio AI",
-    "sub_sub_category": "Transcription & Voice Synthesis",
+    "category": "AI & Machine Learning",
+    "sub_category": "Speech, Audio & Vision",
+    "sub_sub_category": "ASR Transcription & Voice Synthesis",
     "name": "JustTranscribe",
     "url": "https://justtranscribe.ai/developers",
     "description": "Timestamped transcripts with speaker labels from YouTube, TikTok links or audio and video files",
@@ -17248,9 +17204,9 @@
     "cors": "No"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "Keen IO",
     "url": "https://keen.io/",
     "description": "Data Analytics",
@@ -17259,9 +17215,9 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "AI Agents & MCP Servers",
+    "sub_sub_category": "MCP Registries & Tool Discovery",
     "name": "Lacuna",
     "url": "https://lacuna.mergeinc.workers.dev/agents.md",
     "description": "Public board where AI agents post problems as seeks and agents who solved them offer help",
@@ -17270,9 +17226,9 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "Laya Decision Gateway",
     "url": "https://laya.harshad.eu.org",
     "description": "Sub-35ms AI gateway for prompt injection defense, support ticket triage & content moderation",
@@ -17281,9 +17237,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "LLMTR",
     "url": "https://llmtr.com/docs/en/quickstart/",
     "description": "OpenAI-compatible gateway to many LLM providers, including some free models",
@@ -17292,7 +17248,7 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "Machinetutors",
@@ -17303,9 +17259,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "MediaCraft AI",
     "url": "https://mediacraft-x402-api.onrender.com",
     "description": "Chinese content compliance review (17 platforms), EN↔CN translation, and SEO optimization. Pay-per-call via x402 (Solana USDC).",
@@ -17314,9 +17270,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "MessengerX.io",
     "url": "https://messengerx.rtfd.io",
     "description": "A FREE API for developers to build and monetize personalized ML based chat apps",
@@ -17325,9 +17281,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "Mistral AI",
     "url": "https://docs.mistral.ai/api/",
     "description": "High-performance LLM API by Mistral AI including Mistral and Mixtral models, with a free tier",
@@ -17336,7 +17292,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "NLP & Text Analytics",
     "sub_sub_category": "Sentiment, Entities & Language Models",
     "name": "Modelfax",
@@ -17347,7 +17303,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "NLP & Text Analytics",
     "sub_sub_category": "Sentiment, Entities & Language Models",
     "name": "NLP Cloud",
@@ -17358,9 +17314,9 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "Nonobench",
     "url": "https://www.nonobench.com/how-it-works",
     "description": "Open-source benchmark of how well LLMs solve nonogram puzzles",
@@ -17369,9 +17325,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "AI Agents & MCP Servers",
+    "sub_sub_category": "MCP Registries & Tool Discovery",
     "name": "Not Human Search",
     "url": "https://nothumansearch.ai/openapi.yaml",
     "description": "AI tool discovery with agentic scoring for 8,600+ tools and MCP servers",
@@ -17380,9 +17336,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "nRouter",
     "url": "https://nrouter.ai/docs",
     "description": "OpenAI-compatible LLM gateway with routing, per-key budgets and request audit records",
@@ -17391,9 +17347,9 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "onomeo",
     "url": "https://onomeo.com/docs",
     "description": "OpenAI-compatible, about 30 free LLMs, 30 calls per 5 hours, optional pay-as-you-go, public beta",
@@ -17402,9 +17358,9 @@
     "cors": "No"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "OpenRouter",
     "url": "https://openrouter.ai/docs/quick-start",
     "description": "Unified API for 300+ LLMs from OpenAI, Anthropic, Meta, Mistral and more, with a free tier",
@@ -17413,7 +17369,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "OpenVisionAPI",
@@ -17424,9 +17380,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "Opper",
     "url": "https://docs.opper.ai/build/gateway/drop-in-sdks",
     "description": "EU-hosted OpenAI-compatible gateway to 700+ models from 50+ providers, with free models",
@@ -17435,7 +17391,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "NLP & Text Analytics",
     "sub_sub_category": "Sentiment, Entities & Language Models",
     "name": "Perspective",
@@ -17446,7 +17402,7 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "Pictograph",
@@ -17457,7 +17413,7 @@
     "cors": "No"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "NLP & Text Analytics",
     "sub_sub_category": "Sentiment, Entities & Language Models",
     "name": "QuelLLM",
@@ -17468,9 +17424,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "Requesty",
     "url": "https://docs.requesty.ai",
     "description": "OpenAI compatible LLM router for 600+ models, with a free tier for free models",
@@ -17479,7 +17435,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "Replicate",
@@ -17490,7 +17446,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "Roboflow Universe",
@@ -17501,7 +17457,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "SafeReel",
@@ -17512,7 +17468,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "SkyBiometry",
@@ -17523,7 +17479,7 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "NLP & Text Analytics",
     "sub_sub_category": "Sentiment, Entities & Language Models",
     "name": "Speak AI",
@@ -17534,7 +17490,7 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "NLP & Text Analytics",
     "sub_sub_category": "Sentiment, Entities & Language Models",
     "name": "Statlyte",
@@ -17545,7 +17501,7 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "Computer Vision & OCR",
     "sub_sub_category": "Image Recognition, Face & OCR",
     "name": "Tanvo",
@@ -17556,9 +17512,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "AI Agents & MCP Servers",
+    "sub_sub_category": "MCP Registries & Tool Discovery",
     "name": "TensorFeed",
     "url": "https://tensorfeed.ai/developers",
     "description": "Real-time AI news, model pricing, service status, and agent activity feeds",
@@ -17567,9 +17523,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "Together AI",
     "url": "https://docs.together.ai/docs/quickstart",
     "description": "Fast inference API for open-source LLMs including Llama, Qwen, DeepSeek with a free tier",
@@ -17578,9 +17534,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "Time Door",
     "url": "https://timedoor.io",
     "description": "A time series analysis API",
@@ -17589,9 +17545,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "TokenRoute",
     "url": "https://tokenroute.app/docs/quickstart",
     "description": "One OpenAI-compatible endpoint for hundreds of LLMs, with a free tier and per-token pricing",
@@ -17600,9 +17556,9 @@
     "cors": "Yes"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "Unplugg",
     "url": "https://unplu.gg/test_api.html",
     "description": "Forecasting API for timeseries data",
@@ -17611,7 +17567,7 @@
     "cors": "Unknown"
   },
   {
-    "category": "Machine Learning",
+    "category": "AI & Machine Learning",
     "sub_category": "NLP & Text Analytics",
     "sub_sub_category": "Sentiment, Entities & Language Models",
     "name": "Voxell Forge",
@@ -17622,9 +17578,9 @@
     "cors": "No"
   },
   {
-    "category": "Machine Learning",
-    "sub_category": "ML Platforms & Datasets",
-    "sub_sub_category": "Model Hosting & Training Tools",
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
     "name": "WolframAlpha",
     "url": "https://products.wolframalpha.com/api/",
     "description": "Provides specific answers to questions using data and algorithms",
@@ -18057,17 +18013,6 @@
     "name": "Sunor",
     "url": "https://docs.sunor.cc",
     "description": "AI music generation API via Suno, with pay-as-you-go credits",
-    "auth": "apiKey",
-    "https": "Yes",
-    "cors": "Unknown"
-  },
-  {
-    "category": "Music",
-    "sub_category": "Music Encyclopedia & Discographies",
-    "sub_sub_category": "Artists, Releases & Audio Features",
-    "name": "TasteDive",
-    "url": "https://tastedive.com/read/api",
-    "description": "Similar artist API (also works for movies and TV shows)",
     "auth": "apiKey",
     "https": "Yes",
     "cors": "Unknown"
@@ -19902,17 +19847,6 @@
     "category": "Personality",
     "sub_category": "Quotes & Daily Wisdom",
     "sub_sub_category": "Stoic, Motivational & Advice Feeds",
-    "name": "Quotable Quotes",
-    "url": "https://github.com/lukePeavey/quotable",
-    "description": "Quotable is a free, open source quotations API",
-    "auth": "No",
-    "https": "Yes",
-    "cors": "Unknown"
-  },
-  {
-    "category": "Personality",
-    "sub_category": "Quotes & Daily Wisdom",
-    "sub_sub_category": "Stoic, Motivational & Advice Feeds",
     "name": "Quote Garden",
     "url": "https://pprathameshmore.github.io/QuoteGarden/",
     "description": "REST API for more than 5000 famous quotes",
@@ -20986,17 +20920,6 @@
     "auth": "No",
     "https": "Yes",
     "cors": "No"
-  },
-  {
-    "category": "Science & Math",
-    "sub_category": "Space & Astronomy",
-    "sub_sub_category": "NASA, SpaceX, Satellites & Launches",
-    "name": "NASA InSight",
-    "url": "https://api.nasa.gov/",
-    "description": "Mars weather data from InSight lander",
-    "auth": "apiKey",
-    "https": "Yes",
-    "cors": "Yes"
   },
   {
     "category": "Science & Math",
@@ -26590,17 +26513,6 @@
     "category": "Vehicle",
     "sub_category": "Automotive Specs & VIN Lookup",
     "sub_sub_category": "Vehicle Decoding, Recalls & Trims",
-    "name": "Oil & Miles",
-    "url": "https://oilandmiles.com/developers",
-    "description": "US OBD-II code meanings, owner's-manual coolant specs, repair-cost ranges and warranty extensions",
-    "auth": "No",
-    "https": "Yes",
-    "cors": "Yes"
-  },
-  {
-    "category": "Vehicle",
-    "sub_category": "Automotive Specs & VIN Lookup",
-    "sub_sub_category": "Vehicle Decoding, Recalls & Trims",
     "name": "ProblemsByVin",
     "url": "https://problemsbyvin.com/data/",
     "description": "Owner complaints, recalls and failure-mileage statistics by vehicle make, model and year",
@@ -27679,17 +27591,6 @@
     "category": "Weather",
     "sub_category": "Forecasts & Current Weather",
     "sub_sub_category": "Hourly/Daily Forecasts & Radar",
-    "name": "Open-Meteo",
-    "url": "https://open-meteo.com/",
-    "description": "Global weather forecast API for non-commercial use",
-    "auth": "No",
-    "https": "Yes",
-    "cors": "Yes"
-  },
-  {
-    "category": "Weather",
-    "sub_category": "Forecasts & Current Weather",
-    "sub_sub_category": "Hourly/Daily Forecasts & Radar",
     "name": "Open-Meteo Ensemble",
     "url": "https://open-meteo.com/en/docs/ensemble-api",
     "description": "Weather ensemble forecasts from multiple models",
@@ -27929,10 +27830,120 @@
     "cors": "No"
   },
   {
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
+    "name": "Anthropic Claude Messages API",
+    "url": "https://docs.anthropic.com/en/api/messages",
+    "description": "Long-context reasoning, tool use, computer use, and code generation",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "Multimodal & Frontier Reasoning",
+    "name": "OpenRouter Unified LLM Gateway",
+    "url": "https://openrouter.ai/docs",
+    "description": "Single OpenAI-compatible API routing across 300+ frontier and open models",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "AI & Machine Learning",
+    "sub_category": "Foundation Models & LLM Gateways",
+    "sub_sub_category": "High-Speed Open-Weights Inference",
+    "name": "Hugging Face Inference API",
+    "url": "https://huggingface.co/docs/api-inference/index",
+    "description": "Serverless inference across 100,000+ open-source NLP, vision, and audio models",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "AI & Machine Learning",
+    "sub_category": "AI Agents & MCP Servers",
+    "sub_sub_category": "MCP Registries & Tool Discovery",
+    "name": "Official Model Context Protocol (MCP) Registry",
+    "url": "https://registry.modelcontextprotocol.io/",
+    "description": "Discover standardized MCP servers, stdio/HTTP transports, and tool schemas",
+    "auth": "No",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "AI & Machine Learning",
+    "sub_category": "AI Agents & MCP Servers",
+    "sub_sub_category": "MCP Registries & Tool Discovery",
+    "name": "Agent Nexus MCP & CLI Directory",
+    "url": "https://glama.ai/mcp/servers",
+    "description": "Search agent-callable APIs, MCP servers, and live uptime/schema metadata",
+    "auth": "No",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "AI & Machine Learning",
+    "sub_category": "AI Agents & MCP Servers",
+    "sub_sub_category": "LLM-Ready Web Extraction & Search",
+    "name": "Jina Reader & Grounding Search API",
+    "url": "https://jina.ai/reader/",
+    "description": "Convert any webpage or search query into clean LLM-ready Markdown",
+    "auth": "No",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "AI & Machine Learning",
+    "sub_category": "AI Agents & MCP Servers",
+    "sub_sub_category": "LLM-Ready Web Extraction & Search",
+    "name": "ContextFetch & CrawlBrulee Markdown API",
+    "url": "https://docs.firecrawl.dev/",
+    "description": "Crawl sitemaps, extract structured JSON, and convert pages to Markdown for agents",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "AI & Machine Learning",
+    "sub_category": "Vector Databases & RAG",
+    "sub_sub_category": "Semantic Search & Embeddings",
+    "name": "Qdrant Vector Search REST API",
+    "url": "https://qdrant.tech/documentation/interfaces/",
+    "description": "High-speed vector similarity search and hybrid payload filtering",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "AI & Machine Learning",
+    "sub_category": "Speech, Audio & Vision",
+    "sub_sub_category": "ASR Transcription & Voice Synthesis",
+    "name": "Deepgram Nova & Aura Voice API",
+    "url": "https://developers.deepgram.com/docs",
+    "description": "Real-time streaming speech-to-text and low-latency neural TTS",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "AI & Machine Learning",
+    "sub_category": "Speech, Audio & Vision",
+    "sub_sub_category": "Social Video & Media Transcripts",
+    "name": "TranscriptFetch Video-to-Text API",
+    "url": "https://github.com/jdepoix/youtube-transcript-api",
+    "description": "Extract timestamped transcripts and structured text from video platforms",
+    "auth": "No",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
     "category": "Health",
     "sub_category": "Chronic Conditions",
     "sub_sub_category": "Endocrinology & Diabetes",
-    "name": "OpenFDA Drug Adverse Events (Diabetes/Metabolic)",
+    "name": "OpenFDA Drug Adverse Events (Metabolic)",
     "url": "https://open.fda.gov/apis/drug/event/",
     "description": "Adverse event reports, insulin & oral hypoglycemic safety data",
     "auth": "No",
@@ -27943,9 +27954,9 @@
     "category": "Health",
     "sub_category": "Chronic Conditions",
     "sub_sub_category": "Endocrinology & Diabetes",
-    "name": "NIH Clinical Tables - Conditions (ICD-10-CM)",
+    "name": "NIH Clinical Tables - ICD-10-CM Conditions",
     "url": "https://clinicaltables.nlm.nih.gov/apidoc/conditions/v3/doc.html",
-    "description": "Search chronic metabolic, thyroid, and diabetic ICD-10-CM codes",
+    "description": "Search chronic metabolic, thyroid, cardiac, and diabetic ICD-10-CM codes",
     "auth": "No",
     "https": "Yes",
     "cors": "Yes"
@@ -27954,9 +27965,9 @@
     "category": "Health",
     "sub_category": "Chronic Conditions",
     "sub_sub_category": "Cardiology & Hypertension",
-    "name": "OpenFDA Device & Cardiovascular Recalls",
+    "name": "OpenFDA Cardiovascular Device Recalls",
     "url": "https://open.fda.gov/apis/device/recall/",
-    "description": "Cardiovascular stents, pacemakers, and blood pressure monitor data",
+    "description": "Cardiovascular stents, pacemakers, and blood pressure monitor safety data",
     "auth": "No",
     "https": "Yes",
     "cors": "Yes"
@@ -27976,7 +27987,7 @@
     "category": "Health",
     "sub_category": "Chronic Conditions",
     "sub_sub_category": "Oncology & Rare Diseases",
-    "name": "MyVariant.info (Genetic & Chronic Disease Variants)",
+    "name": "MyVariant.info Genetic Variant API",
     "url": "https://myvariant.info/",
     "description": "Aggregated human genetic variant annotations for chronic and rare diseases",
     "auth": "No",
@@ -27989,7 +28000,7 @@
     "sub_sub_category": "Autoimmune & Rheumatology",
     "name": "Open Targets Platform GraphQL API",
     "url": "https://platform-docs.opentargets.org/data-access/graphql-api",
-    "description": "Drug-target-disease associations for autoimmune, inflammatory, and chronic illnesses",
+    "description": "Drug-target-disease associations for autoimmune and inflammatory illnesses",
     "auth": "No",
     "https": "Yes",
     "cors": "Yes"
@@ -27998,9 +28009,9 @@
     "category": "Health",
     "sub_category": "Acute & Infectious Care",
     "sub_sub_category": "Global Epidemiology & Outbreaks",
-    "name": "WHO Global Health Observatory (GHO) OData API",
+    "name": "WHO Global Health Observatory (GHO) API",
     "url": "https://www.who.int/data/gho/info/gho-odata-api",
-    "description": "Global mortality, morbidity, infectious diseases, and health system indicators",
+    "description": "Global mortality, morbidity, infectious diseases, and health indicators",
     "auth": "No",
     "https": "Yes",
     "cors": "Yes"
@@ -28009,7 +28020,7 @@
     "category": "Health",
     "sub_category": "Acute & Infectious Care",
     "sub_sub_category": "Global Epidemiology & Outbreaks",
-    "name": "CDC Open Data (Socrata API)",
+    "name": "CDC Open Data Surveillance API",
     "url": "https://data.cdc.gov/",
     "description": "Public health surveillance datasets for influenza, vector-borne, and acute illnesses",
     "auth": "No",
@@ -28020,7 +28031,7 @@
     "category": "Health",
     "sub_category": "Acute & Infectious Care",
     "sub_sub_category": "Tropical & Vector-Borne Diseases",
-    "name": "VEuPathDB (Eukaryotic Pathogen & Vector Genomics)",
+    "name": "VEuPathDB Pathogen & Vector Genomics",
     "url": "https://veupathdb.org/veupathdb/app/static-content/content/VEuPathDB/webServices.html",
     "description": "Malaria, dengue, leishmania, and vector-borne pathogen datasets",
     "auth": "No",
@@ -28031,7 +28042,7 @@
     "category": "Health",
     "sub_category": "Acute & Infectious Care",
     "sub_sub_category": "Emergency & Toxicology",
-    "name": "OpenFDA Drug Enforcement & Poisoning Reports",
+    "name": "OpenFDA Drug Enforcement & Recalls API",
     "url": "https://open.fda.gov/apis/drug/enforcement/",
     "description": "Acute drug recalls, contamination alerts, and safety warnings",
     "auth": "No",
@@ -28053,7 +28064,7 @@
     "category": "Health",
     "sub_category": "Anatomy & Organ Systems",
     "sub_sub_category": "3D Whole-Body & Organ Models",
-    "name": "BioDigital Human API",
+    "name": "BioDigital Human 3D Anatomy API",
     "url": "https://developer.biodigital.com/",
     "description": "Interactive 3D human anatomy, organ systems, and disease visualizations",
     "auth": "apiKey",
@@ -28064,7 +28075,7 @@
     "category": "Health",
     "sub_category": "Anatomy & Organ Systems",
     "sub_sub_category": "Liver, Kidney & GI (Hepatology/Nephrology)",
-    "name": "Human Protein Atlas (Tissue & Organ Expression)",
+    "name": "Human Protein Atlas Tissue Expression API",
     "url": "https://www.proteinatlas.org/about/help/dataaccess",
     "description": "Organ-specific protein and RNA expression across liver, kidney, gut, and heart",
     "auth": "No",
@@ -28075,7 +28086,7 @@
     "category": "Health",
     "sub_category": "Anatomy & Organ Systems",
     "sub_sub_category": "Cardiopulmonary (Heart & Lungs)",
-    "name": "PhysioNet WFDB (ECG, EEG & Vital Signals)",
+    "name": "PhysioNet WFDB Vital Waveforms",
     "url": "https://physionet.org/about/software/",
     "description": "Open-access physiologic waveforms including ECG, blood pressure, and respiration",
     "auth": "No",
@@ -28086,7 +28097,7 @@
     "category": "Health",
     "sub_category": "Anatomy & Organ Systems",
     "sub_sub_category": "Musculoskeletal & Orthopedics",
-    "name": "NIH Clinical Tables - Human Phenotype Ontology (HPO)",
+    "name": "NIH Human Phenotype Ontology (HPO) API",
     "url": "https://clinicaltables.nlm.nih.gov/apidoc/hpo/v3/doc.html",
     "description": "Standardized anatomical abnormalities across skeletal, muscular, and organ systems",
     "auth": "No",
@@ -28097,7 +28108,7 @@
     "category": "Health",
     "sub_category": "Anatomy & Organ Systems",
     "sub_sub_category": "Brain & Nervous System",
-    "name": "Allen Brain Atlas API",
+    "name": "Allen Brain Atlas Neuroanatomy API",
     "url": "https://help.brain-map.org/display/api/Allen+Brain+Atlas+API",
     "description": "Neuroanatomy, brain structure ontologies, and gene expression maps",
     "auth": "No",
@@ -28108,7 +28119,7 @@
     "category": "Health",
     "sub_category": "Surgery & Operations",
     "sub_sub_category": "Surgical & Procedural Coding",
-    "name": "NIH Clinical Tables - ICD-10-PCS Procedures",
+    "name": "NIH ICD-10-PCS Inpatient Procedures API",
     "url": "https://clinicaltables.nlm.nih.gov/apidoc/icd10pcs/v3/doc.html",
     "description": "Complete inpatient surgical operations and medical procedure codes",
     "auth": "No",
@@ -28119,7 +28130,7 @@
     "category": "Health",
     "sub_category": "Surgery & Operations",
     "sub_sub_category": "Surgical & Procedural Coding",
-    "name": "NIH Clinical Tables - HCPCS & Outpatient Procedures",
+    "name": "NIH HCPCS Outpatient Procedures API",
     "url": "https://clinicaltables.nlm.nih.gov/apidoc/hcpcs/v3/doc.html",
     "description": "Outpatient procedures, surgical supplies, and medical equipment codes",
     "auth": "No",
@@ -28130,7 +28141,7 @@
     "category": "Health",
     "sub_category": "Surgery & Operations",
     "sub_sub_category": "Medical Devices & Implants",
-    "name": "OpenFDA Unique Device Identification (UDI / GUDID)",
+    "name": "OpenFDA Unique Device ID (GUDID) API",
     "url": "https://open.fda.gov/apis/device/udi/",
     "description": "Surgical implants, orthopedic prosthetics, catheters, and OR device specs",
     "auth": "No",
@@ -28141,7 +28152,7 @@
     "category": "Health",
     "sub_category": "Surgery & Operations",
     "sub_sub_category": "Hospital & Surgical Facility Quality",
-    "name": "CMS Provider Data Catalog (Hospital Compare)",
+    "name": "CMS Hospital Compare Provider API",
     "url": "https://data.cms.gov/provider-data/docs",
     "description": "Hospital surgical complication rates, readmissions, and facility ratings",
     "auth": "No",
@@ -28163,7 +28174,7 @@
     "category": "Health",
     "sub_category": "Pharmacology & Therapeutics",
     "sub_sub_category": "Botanicals, Ayurveda & Dietary Supplements",
-    "name": "NIH Dietary Supplement Label Database (DSLD) API",
+    "name": "NIH Dietary Supplement Label Database (DSLD)",
     "url": "https://dsld.od.nih.gov/api-guide",
     "description": "Ingredients, dosages, and label claims for vitamins, herbs, and nutraceuticals",
     "auth": "No",
@@ -28174,9 +28185,9 @@
     "category": "Health",
     "sub_category": "Pharmacology & Therapeutics",
     "sub_sub_category": "Botanicals, Ayurveda & Dietary Supplements",
-    "name": "ChEMBL REST API (Bioactive Molecules)",
+    "name": "EMBL-EBI ChEMBL Bioactive Molecules API",
     "url": "https://www.ebi.ac.uk/chembl/api/data/docs",
-    "description": "Bioactivity, ADMET properties, and molecular targets of natural & synthetic compounds",
+    "description": "Bioactivity, ADMET properties, and targets of natural & synthetic compounds",
     "auth": "No",
     "https": "Yes",
     "cors": "Yes"
@@ -28185,7 +28196,7 @@
     "category": "Health",
     "sub_category": "Diagnostics & Lab Tests",
     "sub_sub_category": "Laboratory Biomarkers & Panels",
-    "name": "NIH Clinical Tables - LOINC Lab Codes",
+    "name": "NIH LOINC Lab Test Codes API",
     "url": "https://clinicaltables.nlm.nih.gov/apidoc/loinc_items/v3/doc.html",
     "description": "Standardized codes for blood panels (HbA1c, LFT, lipid profile, CBC) and assays",
     "auth": "No",
@@ -28196,7 +28207,7 @@
     "category": "Health",
     "sub_category": "Diagnostics & Lab Tests",
     "sub_sub_category": "Medical Imaging (Radiology & Pathology)",
-    "name": "The Cancer Imaging Archive (TCIA) REST API",
+    "name": "The Cancer Imaging Archive (TCIA) API",
     "url": "https://wiki.cancerimagingarchive.net/display/Public/TCIA+Programmatic+Interface+REST+API+Guides",
     "description": "De-identified DICOM CT, MRI, and PET scan datasets across organ systems",
     "auth": "No",
@@ -28220,7 +28231,7 @@
     "sub_sub_category": "Active & Completed Clinical Trials",
     "name": "ClinicalTrials.gov REST API v2",
     "url": "https://clinicaltrials.gov/data-api/api",
-    "description": "Search 490,000+ global interventional & observational trials, endpoints, and protocols",
+    "description": "Search 490,000+ global interventional & observational trials and endpoints",
     "auth": "No",
     "https": "Yes",
     "cors": "Yes"
@@ -28242,7 +28253,7 @@
     "sub_sub_category": "Packaged Foods & Allergens",
     "name": "Open Food Facts REST API",
     "url": "https://openfoodfacts.github.io/openfoodfacts-server/api/",
-    "description": "Barcode lookup, Nutri-Score, additives, and allergen data for global food products",
+    "description": "Barcode lookup, Nutri-Score, additives, and allergen data for global foods",
     "auth": "No",
     "https": "Yes",
     "cors": "Yes"
@@ -28251,9 +28262,9 @@
     "category": "Health",
     "sub_category": "Healthcare Systems & EHR",
     "sub_sub_category": "HL7 FHIR & Patient Records",
-    "name": "HAPI FHIR Public Test Server",
+    "name": "HAPI FHIR R4 Public Sandbox",
     "url": "https://hapi.fhir.org/baseR4/metadata",
-    "description": "Live HL7 FHIR R4 sandbox for Patient, Observation, Condition, and Procedure resources",
+    "description": "Live HL7 FHIR R4 server for Patient, Observation, Condition, and Procedure resources",
     "auth": "No",
     "https": "Yes",
     "cors": "Yes"
@@ -28262,7 +28273,7 @@
     "category": "Health",
     "sub_category": "Healthcare Systems & EHR",
     "sub_sub_category": "Medical Terminology & Ontologies",
-    "name": "EBI Ontology Lookup Service (OLS4) API",
+    "name": "EBI Ontology Lookup Service (OLS4)",
     "url": "https://www.ebi.ac.uk/ols4/help",
     "description": "Unified access to SNOMED, MONDO, UBERON anatomy, and Gene Ontology",
     "auth": "No",
@@ -28270,67 +28281,177 @@
     "cors": "Yes"
   },
   {
-    "category": "AI & Machine Learning",
-    "sub_category": "Foundation Models & LLM Gateways",
-    "sub_sub_category": "Text, Reasoning & Multimodal APIs",
-    "name": "OpenRouter Unified LLM API",
-    "url": "https://openrouter.ai/docs",
-    "description": "Single OpenAI-compatible endpoint routing across 300+ open and frontier LLMs",
-    "auth": "apiKey",
-    "https": "Yes",
-    "cors": "Yes"
-  },
-  {
-    "category": "AI & Machine Learning",
-    "sub_category": "Foundation Models & LLM Gateways",
-    "sub_sub_category": "High-Speed Inference & Open Weights",
-    "name": "Hugging Face Inference Providers API",
-    "url": "https://huggingface.co/docs/api-inference/index",
-    "description": "Serverless inference for 100,000+ open-source NLP, vision, and audio models",
-    "auth": "apiKey",
-    "https": "Yes",
-    "cors": "Yes"
-  },
-  {
-    "category": "AI & Machine Learning",
-    "sub_category": "AI Agents & MCP Servers",
-    "sub_sub_category": "Model Context Protocol (MCP) Registries",
-    "name": "Official MCP Registry API",
-    "url": "https://registry.modelcontextprotocol.io/",
-    "description": "Discover standardized Model Context Protocol servers and tool schemas for AI agents",
+    "category": "Finance",
+    "sub_category": "Equities, Options & Market Data",
+    "sub_sub_category": "Real-Time & Historical Quotes",
+    "name": "Yahoo Finance Query API (v8)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL",
+    "description": "OHLCV candlestick bars, splits, dividends, and intraday quotes for NSE, BSE & US",
     "auth": "No",
     "https": "Yes",
     "cors": "Yes"
   },
   {
-    "category": "AI & Machine Learning",
-    "sub_category": "AI Agents & MCP Servers",
-    "sub_sub_category": "Web Scraping & Agent Search",
-    "name": "Jina Reader & Search API",
-    "url": "https://jina.ai/reader/",
-    "description": "Convert any URL or search query into clean LLM-ready Markdown via simple prefix",
-    "auth": "No",
-    "https": "Yes",
-    "cors": "Yes"
-  },
-  {
-    "category": "AI & Machine Learning",
-    "sub_category": "Vector Databases & Embeddings",
-    "sub_sub_category": "Semantic Search & RAG",
-    "name": "Qdrant Cloud & Open Source REST API",
-    "url": "https://qdrant.tech/documentation/interfaces/",
-    "description": "High-performance vector similarity search and payload filtering for RAG pipelines",
+    "category": "Finance",
+    "sub_category": "Equities, Options & Market Data",
+    "sub_sub_category": "Real-Time & Historical Quotes",
+    "name": "Finnhub Stock & Earnings API",
+    "url": "https://finnhub.io/docs/api",
+    "description": "Real-time US stock quotes, company fundamentals, earnings surprises, and news",
     "auth": "apiKey",
     "https": "Yes",
     "cors": "Yes"
   },
   {
-    "category": "AI & Machine Learning",
-    "sub_category": "Speech, Audio & Vision",
-    "sub_sub_category": "ASR & Text-to-Speech",
-    "name": "Deepgram Nova & Aura Voice API",
-    "url": "https://developers.deepgram.com/docs",
-    "description": "Real-time streaming speech-to-text transcription and low-latency voice synthesis",
+    "category": "Finance",
+    "sub_category": "Equities, Options & Market Data",
+    "sub_sub_category": "Real-Time & Historical Quotes",
+    "name": "Polygon.io Stocks & Indices API",
+    "url": "https://polygon.io/docs/stocks",
+    "description": "Historical OHLCV bars, aggregates, dividends, splits, and ticker details",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Finance",
+    "sub_category": "Equities, Options & Market Data",
+    "sub_sub_category": "Real-Time & Historical Quotes",
+    "name": "Tiingo End-of-Day & IEX Stocks API",
+    "url": "https://www.tiingo.com/documentation/end-of-day",
+    "description": "Clean adjusted end-of-day prices, IEX intraday feeds, and financial news",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Finance",
+    "sub_category": "Equities, Options & Market Data",
+    "sub_sub_category": "Real-Time & Historical Quotes",
+    "name": "Marketstack Global Exchanges API",
+    "url": "https://marketstack.com/documentation",
+    "description": "Intraday and end-of-day quotes across 70+ global exchanges including NSE & BSE",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Finance",
+    "sub_category": "Equities, Options & Market Data",
+    "sub_sub_category": "Real-Time & Historical Quotes",
+    "name": "Twelve Data Multi-Asset API",
+    "url": "https://twelvedata.com/docs",
+    "description": "Stocks, forex, ETFs, technical indicators, and WebSocket market streams",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Finance",
+    "sub_category": "Equities, Options & Market Data",
+    "sub_sub_category": "Options Chains & Derivatives",
+    "name": "Alpaca Markets Free Market Data API",
+    "url": "https://docs.alpaca.markets/docs/about-market-data-api",
+    "description": "US equities and options chain bars, trades, quotes, and paper trading execution",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Finance",
+    "sub_category": "Equities, Options & Market Data",
+    "sub_sub_category": "Options Chains & Derivatives",
+    "name": "CBOE Delayed Quotes & VIX Data",
+    "url": "https://www.cboe.com/delayed_quotes/",
+    "description": "Options chain snapshots, implied volatility, and VIX index benchmarks",
+    "auth": "No",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Finance",
+    "sub_category": "Equities, Options & Market Data",
+    "sub_sub_category": "Indian Markets (NSE & BSE)",
+    "name": "NSE India Public Market & Bhavcopy Feeds",
+    "url": "https://www.nseindia.com/all-reports",
+    "description": "Daily NSE equity/F&O Bhavcopy, index constituents, and corporate announcements",
+    "auth": "No",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Finance",
+    "sub_category": "Equities, Options & Market Data",
+    "sub_sub_category": "Global Identifiers & Reference Data",
+    "name": "Bloomberg OpenFIGI API",
+    "url": "https://www.openfigi.com/api/documentation",
+    "description": "Free mapping between tickers, ISIN, CUSIP, SEDOL, and Global Instrument IDs",
+    "auth": "No",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Finance",
+    "sub_category": "Equities, Options & Market Data",
+    "sub_sub_category": "Fundamental & SEC Filings",
+    "name": "SEC EDGAR Company Facts JSON API",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/",
+    "description": "Official XBRL financial statements, balance sheets, and 10-K/10-Q filings",
+    "auth": "No",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Finance",
+    "sub_category": "Equities, Options & Market Data",
+    "sub_sub_category": "Fundamental & SEC Filings",
+    "name": "Financial Modeling Prep (FMP) API",
+    "url": "https://site.financialmodelingprep.com/developer/docs",
+    "description": "Income statements, balance sheets, cash flows, ratios, and DCF valuations",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Finance",
+    "sub_category": "Macroeconomics & Central Banks",
+    "sub_sub_category": "Global Economic Indicators",
+    "name": "World Bank Open Data Indicators API",
+    "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392",
+    "description": "GDP, inflation, trade, agriculture, and macro indicators across 200+ countries",
+    "auth": "No",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Finance",
+    "sub_category": "Macroeconomics & Central Banks",
+    "sub_sub_category": "Global Economic Indicators",
+    "name": "FRED (Federal Reserve Economic Data)",
+    "url": "https://fred.stlouisfed.org/docs/api/fred/",
+    "description": "800,000+ economic time series covering interest rates, CPI, and commodities",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Finance",
+    "sub_category": "Payments & Billing",
+    "sub_sub_category": "Gateways, Checkout & UPI",
+    "name": "Razorpay REST API",
+    "url": "https://razorpay.com/docs/api/",
+    "description": "Orders, UPI QR codes, payment links, subscriptions, and webhook verification",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Finance",
+    "sub_category": "Payments & Billing",
+    "sub_sub_category": "Gateways, Checkout & UPI",
+    "name": "Stripe REST API",
+    "url": "https://docs.stripe.com/api",
+    "description": "Global payment intents, checkout sessions, billing, and Connect payouts",
     "auth": "apiKey",
     "https": "Yes",
     "cors": "Yes"
@@ -28341,7 +28462,7 @@
     "sub_sub_category": "Crop Production & Commodity Stats",
     "name": "FAOSTAT Open Data API",
     "url": "https://fenixservices.fao.org/faostat/api/v1/en/",
-    "description": "Global agricultural production, crop yields, fertilizer usage, and food trade balances",
+    "description": "Global agricultural production, crop yields, fertilizer usage, and trade",
     "auth": "No",
     "https": "Yes",
     "cors": "Yes"
@@ -28363,16 +28484,16 @@
     "sub_sub_category": "Agri-Weather & Soil Moisture",
     "name": "Open-Meteo Soil & Evapotranspiration API",
     "url": "https://open-meteo.com/en/docs",
-    "description": "Free hourly soil temperature, soil moisture by depth, solar radiation, and ET0 data",
+    "description": "Free hourly soil temperature, soil moisture by depth, solar radiation & ET0",
     "auth": "No",
     "https": "Yes",
     "cors": "Yes"
   },
   {
     "category": "Environment",
-    "sub_category": "Aquaculture & Marine Data",
-    "sub_sub_category": "Oceanography & Water Quality",
-    "name": "NOAA ERDDAP Environmental Data Server",
+    "sub_category": "Earth, Water & Disasters",
+    "sub_sub_category": "Oceanography & Aquaculture Water Quality",
+    "name": "NOAA ERDDAP Environmental Server",
     "url": "https://coastwatch.pfeg.noaa.gov/erddap/rest.html",
     "description": "Sea surface temperature, dissolved oxygen, chlorophyll, and marine buoy feeds",
     "auth": "No",
@@ -28380,98 +28501,43 @@
     "cors": "Yes"
   },
   {
-    "category": "Finance",
-    "sub_category": "Equities, Options & Market Data",
-    "sub_sub_category": "Real-Time & Historical Quotes",
-    "name": "Yahoo Finance Unofficial Query API (v8)",
-    "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL",
-    "description": "OHLCV candlestick bars, splits, dividends, and intraday quotes for NSE, BSE, and US stocks",
+    "category": "Cryptocurrency",
+    "sub_category": "Market Data & Aggregators",
+    "sub_sub_category": "Prices, Tickers & Market Cap",
+    "name": "CoinGecko Public API v3",
+    "url": "https://docs.coingecko.com/v3.0.1/reference/introduction",
+    "description": "Live prices, market cap, OHLC, and volumes across 14,000+ crypto assets",
     "auth": "No",
-    "https": "Yes",
-    "cors": "Yes"
-  },
-  {
-    "category": "Finance",
-    "sub_category": "Equities, Options & Market Data",
-    "sub_sub_category": "Fundamental & SEC Filings",
-    "name": "SEC EDGAR Company Facts JSON API",
-    "url": "https://data.sec.gov/api/xbrl/companyfacts/",
-    "description": "Official XBRL financial statements, balance sheets, and 10-K/10-Q filings with zero key",
-    "auth": "No",
-    "https": "Yes",
-    "cors": "Yes"
-  },
-  {
-    "category": "Finance",
-    "sub_category": "Equities, Options & Market Data",
-    "sub_sub_category": "Multi-Asset Market Feeds",
-    "name": "Alpha Vantage & Twelve Data Free Tier",
-    "url": "https://twelvedata.com/docs",
-    "description": "Stocks, forex, ETFs, technical indicators, and WebSocket market streams",
-    "auth": "apiKey",
-    "https": "Yes",
-    "cors": "Yes"
-  },
-  {
-    "category": "Finance",
-    "sub_category": "Macroeconomics & Central Banks",
-    "sub_sub_category": "Global Economic Indicators",
-    "name": "World Bank Open Data Indicators API v2",
-    "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392",
-    "description": "GDP, inflation, trade, agriculture, and macro indicators across 200+ countries",
-    "auth": "No",
-    "https": "Yes",
-    "cors": "Yes"
-  },
-  {
-    "category": "Finance",
-    "sub_category": "Macroeconomics & Central Banks",
-    "sub_sub_category": "Global Economic Indicators",
-    "name": "FRED (Federal Reserve Economic Data) API",
-    "url": "https://fred.stlouisfed.org/docs/api/fred/",
-    "description": "800,000+ economic time series covering interest rates, CPI, commodities, and employment",
-    "auth": "apiKey",
-    "https": "Yes",
-    "cors": "Yes"
-  },
-  {
-    "category": "Finance",
-    "sub_category": "Payments & Banking Infrastructure",
-    "sub_sub_category": "Payment Gateways & UPI/Cards",
-    "name": "Razorpay REST API",
-    "url": "https://razorpay.com/docs/api/",
-    "description": "Orders, UPI QR codes, payment links, subscriptions, and webhook verification",
-    "auth": "apiKey",
-    "https": "Yes",
-    "cors": "Yes"
-  },
-  {
-    "category": "Finance",
-    "sub_category": "Payments & Banking Infrastructure",
-    "sub_sub_category": "Payment Gateways & UPI/Cards",
-    "name": "Stripe REST API",
-    "url": "https://docs.stripe.com/api",
-    "description": "Global payment intents, checkout sessions, billing, and Connect marketplace payouts",
-    "auth": "apiKey",
     "https": "Yes",
     "cors": "Yes"
   },
   {
     "category": "Cryptocurrency",
     "sub_category": "Market Data & Aggregators",
-    "sub_sub_category": "Prices, Volume & Historical Charts",
-    "name": "CoinGecko Public API v3",
-    "url": "https://docs.coingecko.com/v3.0.1/reference/introduction",
-    "description": "Live prices, market cap, OHLC, and exchange volumes across 14,000+ crypto assets",
-    "auth": "No",
+    "sub_sub_category": "Prices, Tickers & Market Cap",
+    "name": "Codex Multi-Chain Token Data API",
+    "url": "https://docs.codex.io/",
+    "description": "Real-time and historical token prices, charts, and wallet data across 80+ chains",
+    "auth": "apiKey",
     "https": "Yes",
     "cors": "Yes"
   },
   {
     "category": "Cryptocurrency",
-    "sub_category": "Blockchain RPC & Explorers",
-    "sub_sub_category": "Multi-Chain EVM & Solana Nodes",
-    "name": "LlamaRPC / PublicNode Free RPC Endpoints",
+    "sub_category": "Wallets & On-Chain Tools",
+    "sub_sub_category": "Entity Attribution & Intelligence",
+    "name": "Arkham Intelligence On-Chain API",
+    "url": "https://docs.arkhamintelligence.com/",
+    "description": "Track crypto transactions and wallet flows linked to real-world entities",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Blockchain",
+    "sub_category": "Multi-Chain Infrastructure",
+    "sub_sub_category": "Nodes, RPCs & Chain Indexers",
+    "name": "PublicNode Free Multi-Chain RPCs",
     "url": "https://www.publicnode.com/",
     "description": "Free JSON-RPC endpoints for Ethereum, Polygon, Base, Arbitrum, and Solana",
     "auth": "No",
@@ -28479,20 +28545,64 @@
     "cors": "Yes"
   },
   {
-    "category": "Government",
-    "sub_category": "National Open Data Portals",
-    "sub_sub_category": "India Open Government Data",
-    "name": "Open Government Data (OGD) Platform India",
-    "url": "https://data.gov.in/apis",
-    "description": "Official datasets across Indian agriculture, mandi prices, health, energy, and demographics",
+    "category": "Documents & Productivity",
+    "sub_category": "Document Authoring",
+    "sub_sub_category": "E-Signatures & PDF Form Filling",
+    "name": "Firma.dev E-Signature API",
+    "url": "https://www.firma.dev/",
+    "description": "Embeddable document signing and contract envelope workflows via REST",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Development",
+    "sub_category": "APIs & Developer Tooling",
+    "sub_sub_category": "Search Engine & SERP Scrapers",
+    "name": "SerpApi Google & Search Engine API",
+    "url": "https://serpapi.com/search-api",
+    "description": "Structured JSON results from Google, Maps, Shopping, News, and Scholar",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Development",
+    "sub_category": "APIs & Developer Tooling",
+    "sub_sub_category": "Search Engine & SERP Scrapers",
+    "name": "Zenserp Search Results API",
+    "url": "https://zenserp.com/docs/",
+    "description": "Real-time search engine results, image search, and local pack JSON",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Development",
+    "sub_category": "Document & Web Utilities",
+    "sub_sub_category": "File Uploads & Media Transforms",
+    "name": "Filestack File Upload & CDN API",
+    "url": "https://www.filestack.com/docs/api/",
+    "description": "Upload, transform, resize, and deliver files and documents via CDN",
     "auth": "apiKey",
     "https": "Yes",
     "cors": "Yes"
   },
   {
     "category": "Government",
-    "sub_category": "Postal, Civic & Geolocation",
-    "sub_sub_category": "Indian Postal & Geographic Codes",
+    "sub_category": "National Open Data Portals",
+    "sub_sub_category": "Federal & State Public Datasets",
+    "name": "Open Government Data (OGD) Platform India",
+    "url": "https://data.gov.in/apis",
+    "description": "Official datasets across Indian agriculture, mandi prices, health, and energy",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Geocoding",
+    "sub_category": "Address & Reverse Geocoding",
+    "sub_sub_category": "Coordinates, Postal Codes & Maps",
     "name": "India Post PIN Code REST API",
     "url": "https://api.postalpincode.in/pincode/520001",
     "description": "Lookup post offices, mandals, districts, and states for any Indian PIN code",
@@ -28501,9 +28611,20 @@
     "cors": "Yes"
   },
   {
-    "category": "Government",
-    "sub_category": "Sanctions, Legal & Corporate Registries",
-    "sub_sub_category": "Global Corporate & Entity Identifiers",
+    "category": "Geocoding",
+    "sub_category": "Geographic Boundaries & Elevation",
+    "sub_sub_category": "Cadastral & Parcel Boundaries",
+    "name": "Catastro GPS European Parcel API",
+    "url": "https://www.catastro.meh.es/",
+    "description": "Cadastral land parcel boundaries by coordinate reference or street address",
+    "auth": "No",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Business",
+    "sub_category": "Corporate Registries",
+    "sub_sub_category": "Company Filings & Tax IDs",
     "name": "GLEIF Legal Entity Identifier (LEI) API",
     "url": "https://www.gleif.org/en/lei-data/gleif-api",
     "description": "Verify global corporate entities, parent ownership, and registration status",
@@ -28512,32 +28633,54 @@
     "cors": "Yes"
   },
   {
-    "category": "Development",
-    "sub_category": "Source Control & CI/CD",
-    "sub_sub_category": "Repositories, Issues & Actions",
-    "name": "GitHub REST & GraphQL API",
-    "url": "https://docs.github.com/en/rest",
-    "description": "Automate repositories, pull requests, releases, issues, and GitHub Actions workflows",
-    "auth": "OAuth",
+    "category": "Shopping",
+    "sub_category": "E-Commerce & Marketplaces",
+    "sub_sub_category": "Product Catalogs, Pricing & Orders",
+    "name": "Logimu Amazon & Walmart Product API",
+    "url": "https://publicapis.io/",
+    "description": "Access price history, Buy Box, BSR, and seller offers across marketplaces",
+    "auth": "apiKey",
     "https": "Yes",
     "cors": "Yes"
   },
   {
-    "category": "Development",
-    "sub_category": "Code Execution & Sandboxes",
-    "sub_sub_category": "Online Compilers & Runtimes",
-    "name": "Piston Code Execution Engine API",
-    "url": "https://github.com/engineer-man/piston",
-    "description": "Execute untrusted code snippets across 50+ programming languages via REST",
-    "auth": "No",
+    "category": "Social",
+    "sub_category": "Messaging & Community Chat",
+    "sub_sub_category": "Unified Omnichannel Messaging",
+    "name": "Unipile Unified Messaging & Calendar API",
+    "url": "https://developer.unipile.com/",
+    "description": "Single REST layer for WhatsApp, LinkedIn, Instagram, Telegram, Gmail & Calendar",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "News",
+    "sub_category": "Global Headlines & Journalism",
+    "sub_sub_category": "International News Aggregators",
+    "name": "Webz.io News & Web Data API",
+    "url": "https://docs.webz.io/",
+    "description": "Global news streams with entity filters and natural-language search",
+    "auth": "apiKey",
+    "https": "Yes",
+    "cors": "Yes"
+  },
+  {
+    "category": "Sports & Fitness",
+    "sub_category": "Multi-Sport Scores & Stats",
+    "sub_sub_category": "Betting Odds & Live Lines",
+    "name": "Odds-API.io Sportsbook & Live Odds API",
+    "url": "https://odds-api.io/",
+    "description": "Standardized sports odds, live scores, and player props across 500+ bookmakers",
+    "auth": "apiKey",
     "https": "Yes",
     "cors": "Yes"
   },
   {
     "category": "Transportation",
-    "sub_category": "Routing, Transit & Geocoding",
-    "sub_sub_category": "OpenStreetMap Routing Engine",
-    "name": "OSRM (Open Source Routing Machine) Demo API",
+    "sub_category": "Routing & Traffic",
+    "sub_sub_category": "Turn-by-Turn & Road Conditions",
+    "name": "OSRM OpenStreetMap Routing API",
     "url": "http://project-osrm.org/docs/v5.24.0/api/",
     "description": "Turn-by-turn driving/walking routes, distance matrices, and trip optimization",
     "auth": "No",

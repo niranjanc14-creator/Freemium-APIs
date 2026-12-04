@@ -258,7 +258,7 @@ class Handler(BaseHTTPRequestHandler):
             conn = sqlite3.connect(DB_PATH)
             conn.row_factory = sqlite3.Row
             total = conn.execute(f"SELECT COUNT(*) FROM apis {clause}", params).fetchone()[0]
-            rows = conn.execute(f"SELECT * FROM apis {clause} ORDER BY id DESC LIMIT 150", params).fetchall()
+            rows = conn.execute(f"SELECT * FROM apis {clause} ORDER BY id DESC LIMIT 500", params).fetchall()
             conn.close()
             self.send_json({"total": total, "items": [dict(r) for r in rows]})
             return
