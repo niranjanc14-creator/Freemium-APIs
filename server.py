@@ -15,21 +15,20 @@ HTML_PAGE = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Freemium APIs Explorer</title>
 <style>
-  :root { --bg: #0f172a; --card: #1e293b; --border: #334155; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; --green: #22c55e; }
+  :root { --bg: #0f172a; --card: #1e293b; --border: #334155; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; }
   * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
   body { margin: 0; background: var(--bg); color: var(--text); padding: 24px; }
   .header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 20px; }
   h1 { margin: 0; font-size: 1.5rem; }
   .badge { background: #0284c7; padding: 4px 10px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; }
-  .controls { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 12px; margin-bottom: 20px; }
-  input, select, button { background: var(--card); color: var(--text); border: 1px solid var(--border); padding: 10px 12px; border-radius: 8px; font-size: 0.9rem; }
+  .controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin-bottom: 20px; }
+  input, select, button { background: var(--card); color: var(--text); border: 1px solid var(--border); padding: 10px 12px; border-radius: 8px; font-size: 0.88rem; }
   button { background: #0284c7; border: none; cursor: pointer; font-weight: 600; }
   button:hover { background: #0369a1; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
   .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
-  .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
-  .cat { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); font-weight: 700; }
-  .title { font-size: 1.05rem; font-weight: 700; margin: 4px 0; }
+  .cat { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); font-weight: 700; line-height: 1.35; }
+  .title { font-size: 1.05rem; font-weight: 700; margin: 6px 0; }
   .desc { font-size: 0.88rem; color: var(--muted); line-height: 1.4; }
   .tags { display: flex; gap: 6px; flex-wrap: wrap; font-size: 0.75rem; }
   .tag { background: #0f172a; border: 1px solid var(--border); padding: 3px 8px; border-radius: 6px; }
@@ -46,14 +45,14 @@ HTML_PAGE = """<!DOCTYPE html>
 </head>
 <body>
   <div class="header">
-    <div>
-      <h1>Freemium APIs Explorer <span class="badge" id="countBadge">Loading...</span></h1>
-    </div>
+    <h1>Freemium APIs Explorer <span class="badge" id="countBadge">Loading...</span></h1>
   </div>
 
   <div class="controls">
-    <input id="q" type="text" placeholder="Search name or description (e.g. weather, stock, crypto, news)..." oninput="loadApis()" />
-    <select id="category" onchange="loadApis()"><option value="">All Categories</option></select>
+    <input id="q" type="text" placeholder="Search APIs (e.g. diabetes, liver, surgery, LOINC)..." oninput="loadApis()" />
+    <select id="category" onchange="onCategoryChange()"><option value="">All Categories</option></select>
+    <select id="sub_category" onchange="onSubCategoryChange()"><option value="">All Sub-Categories</option></select>
+    <select id="sub_sub_category" onchange="loadApis()"><option value="">All Sub-Sub-Categories</option></select>
     <select id="auth" onchange="loadApis()">
       <option value="">Any Auth</option>
       <option value="No">No Auth Required</option>
@@ -86,7 +85,7 @@ HTML_PAGE = """<!DOCTYPE html>
 
 <script>
 async function init() {
-  const res = await fetch('/api/categories');
+  const res = await fetch('/api/taxonomy');
   const cats = await res.json();
   const sel = document.getElementById('category');
   cats.forEach(c => {
@@ -97,10 +96,47 @@ async function init() {
   loadApis();
 }
 
+async function onCategoryChange() {
+  const cat = document.getElementById('category').value;
+  const subSel = document.getElementById('sub_category');
+  const subSubSel = document.getElementById('sub_sub_category');
+  subSel.innerHTML = '<option value="">All Sub-Categories</option>';
+  subSubSel.innerHTML = '<option value="">All Sub-Sub-Categories</option>';
+  if (cat) {
+    const res = await fetch('/api/taxonomy?category=' + encodeURIComponent(cat));
+    const subs = await res.json();
+    subs.forEach(s => {
+      const opt = document.createElement('option');
+      opt.value = s; opt.textContent = s;
+      subSel.appendChild(opt);
+    });
+  }
+  loadApis();
+}
+
+async function onSubCategoryChange() {
+  const cat = document.getElementById('category').value;
+  const sub = document.getElementById('sub_category').value;
+  const subSubSel = document.getElementById('sub_sub_category');
+  subSubSel.innerHTML = '<option value="">All Sub-Sub-Categories</option>';
+  if (cat && sub) {
+    const res = await fetch('/api/taxonomy?category=' + encodeURIComponent(cat) + '&sub_category=' + encodeURIComponent(sub));
+    const subSubs = await res.json();
+    subSubs.forEach(ss => {
+      const opt = document.createElement('option');
+      opt.value = ss; opt.textContent = ss;
+      subSubSel.appendChild(opt);
+    });
+  }
+  loadApis();
+}
+
 async function loadApis() {
   const params = new URLSearchParams({
     q: document.getElementById('q').value,
     category: document.getElementById('category').value,
+    sub_category: document.getElementById('sub_category').value,
+    sub_sub_category: document.getElementById('sub_sub_category').value,
     auth: document.getElementById('auth').value,
     cors: document.getElementById('cors').value,
   });
@@ -111,7 +147,7 @@ async function loadApis() {
   grid.innerHTML = data.items.map(item => `
     <div class="card">
       <div>
-        <div class="cat">${item.category}</div>
+        <div class="cat">${item.category} › ${item.sub_category} › ${item.sub_sub_category}</div>
         <div class="title">${item.name}</div>
         <div class="desc">${item.description}</div>
       </div>
@@ -176,9 +212,16 @@ class Handler(BaseHTTPRequestHandler):
             self.wfile.write(raw)
             return
 
-        if parsed.path == "/api/categories":
+        if parsed.path == "/api/taxonomy":
+            cat = qs.get("category", [""])[0].strip()
+            sub = qs.get("sub_category", [""])[0].strip()
             conn = sqlite3.connect(DB_PATH)
-            rows = [r[0] for r in conn.execute("SELECT DISTINCT category FROM apis ORDER BY category").fetchall()]
+            if cat and sub:
+                rows = [r[0] for r in conn.execute("SELECT DISTINCT sub_sub_category FROM apis WHERE category=? AND sub_category=? ORDER BY sub_sub_category", (cat, sub)).fetchall()]
+            elif cat:
+                rows = [r[0] for r in conn.execute("SELECT DISTINCT sub_category FROM apis WHERE category=? ORDER BY sub_category", (cat,)).fetchall()]
+            else:
+                rows = [r[0] for r in conn.execute("SELECT DISTINCT category FROM apis ORDER BY category").fetchall()]
             conn.close()
             self.send_json(rows)
             return
@@ -186,16 +229,24 @@ class Handler(BaseHTTPRequestHandler):
         if parsed.path == "/api/list":
             q = qs.get("q", [""])[0].strip()
             cat = qs.get("category", [""])[0].strip()
+            sub = qs.get("sub_category", [""])[0].strip()
+            sub_sub = qs.get("sub_sub_category", [""])[0].strip()
             auth = qs.get("auth", [""])[0].strip()
             cors = qs.get("cors", [""])[0].strip()
 
             where, params = [], []
             if q:
-                where.append("(name LIKE ? OR description LIKE ?)")
-                params.extend([f"%{q}%", f"%{q}%"])
+                where.append("(name LIKE ? OR description LIKE ? OR sub_category LIKE ? OR sub_sub_category LIKE ?)")
+                params.extend([f"%{q}%", f"%{q}%", f"%{q}%", f"%{q}%"])
             if cat:
                 where.append("category = ?")
                 params.append(cat)
+            if sub:
+                where.append("sub_category = ?")
+                params.append(sub)
+            if sub_sub:
+                where.append("sub_sub_category = ?")
+                params.append(sub_sub)
             if auth:
                 where.append("auth = ?")
                 params.append(auth)
@@ -207,7 +258,7 @@ class Handler(BaseHTTPRequestHandler):
             conn = sqlite3.connect(DB_PATH)
             conn.row_factory = sqlite3.Row
             total = conn.execute(f"SELECT COUNT(*) FROM apis {clause}", params).fetchone()[0]
-            rows = conn.execute(f"SELECT * FROM apis {clause} LIMIT 120", params).fetchall()
+            rows = conn.execute(f"SELECT * FROM apis {clause} ORDER BY id DESC LIMIT 150", params).fetchall()
             conn.close()
             self.send_json({"total": total, "items": [dict(r) for r in rows]})
             return
