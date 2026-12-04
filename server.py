@@ -260,7 +260,19 @@ class Handler(BaseHTTPRequestHandler):
                 where.append("cors = ?")
                 params.append(cors)
             if region == "india":
-                where.append("(name LIKE '%India%' OR description LIKE '%India%' OR name LIKE '%VAHAN%' OR name LIKE '%Sarathi%' OR name LIKE '%BHASHINI%' OR name LIKE '%ABDM%' OR name LIKE '%IMD%' OR name LIKE '%FSSAI%' OR name LIKE '%ONDC%' OR name LIKE '%UPI%' OR name LIKE '%RBI%' OR name LIKE '%NSE%' OR name LIKE '%BSE%' OR name LIKE '%GST%' OR name LIKE '%ISRO%' OR name LIKE '%ULIP%')")
+                india_terms = [
+                    "India", "Indian", "Indic", ".gov.in", ".nic.in", ".org.in", ".res.in",
+                    "VAHAN", "Sarathi", "BHASHINI", "ABDM", "IMD", "FSSAI", "ONDC",
+                    "UPI", "RBI", "NSE", "BSE", "GST", "ISRO", "ULIP", "IRCTC",
+                    "EPFO", "NPCI", "AMFI", "MoSPI", "CDSCO", "eCourts", "Krutrim",
+                    "Sarvam", "AI4Bharat", "Mappls", "Agmarknet", "Jan Aushadhi", "PM-JAY", "AYUSH"
+                ]
+                conds = []
+                for t in india_terms:
+                    conds.append("name LIKE ? OR description LIKE ? OR url LIKE ?")
+                    params.extend([f"%{t}%", f"%{t}%", f"%{t}%"])
+                # Exclude false-positive substring 'indicators' when 'India' isn't actually present
+                where.append(f"({' OR '.join(conds)}) AND NOT (LOWER(name || ' ' || description || ' ' || url) NOT LIKE '%india%' AND LOWER(name || ' ' || description || ' ' || url) NOT LIKE '%indic%' AND LOWER(url) NOT LIKE '%.in/%' AND LOWER(description) LIKE '%indicators%')")
 
             clause = ("WHERE " + " AND ".join(where)) if where else ""
             conn = sqlite3.connect(DB_PATH)
