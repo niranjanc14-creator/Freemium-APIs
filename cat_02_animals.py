@@ -26,17 +26,26 @@ ANIMALS_COMPLETE = [
     ("Animals", "Avian & Ornithology", "Global Bird Sightings & Acoustics", "BirdNET Acoustic Bird Species Classifier", "https://birdnet.cornell.edu/", "Open-source bioacoustic AI identifying 6,000+ bird species from field audio recordings", "No", "Yes", "Yes", "Global"),
     ("Animals", "Avian & Ornithology", "Indian Ornithology & Migratory Flyways", "eBird India & SACON Wetland Bird Checklists", "https://ebird.org/india/", "State/district Indian bird checklists, Asian Waterbird Census, and Central Asian Flyway data", "apiKey", "Yes", "Yes", "India"),
 
-    # 3. AQUATIC, MARINE & FISHERIES
-    ("Animals", "Aquatic, Marine & Fisheries", "Global Marine Taxonomy & Seafood Data", "WoRMS (World Register of Marine Species) REST API", "https://www.marinespecies.org/rest/", "Authoritative taxonomic classification and nomenclature for all marine organisms", "No", "Yes", "Yes", "Global"),
-    ("Animals", "Aquatic, Marine & Fisheries", "Global Marine Taxonomy & Seafood Data", "OBIS (Ocean Biodiversity Information System) API", "https://api.obis.org/", "Global marine species distribution, depth profiles, and ocean biogeography records", "No", "Yes", "Yes", "Global"),
-    ("Animals", "Aquatic, Marine & Fisheries", "Global Marine Taxonomy & Seafood Data", "FishBase & SeaLifeBase Open Taxonomic Datasets", "https://www.fishbase.se/", "35,000+ finfish species growth parameters, feeding habits, aquaculture traits & water tolerances", "No", "Yes", "Yes", "Global"),
-    ("Animals", "Aquatic, Marine & Fisheries", "Global Marine Taxonomy & Seafood Data", "NOAA FishWatch Sustainable Seafood API", "https://www.fishwatch.gov/", "Population status, harvest rates, nutritional profiles, and sustainability of marine species", "No", "Yes", "Yes", "Global"),
-    ("Animals", "Aquatic, Marine & Fisheries", "Indian Fisheries & Aquaculture", "ICAR-CMFRI Indian Marine Fisheries & Landing Data", "https://www.cmfri.org.in/", "Indian coastal marine fish landings, pelagic/demersal species stock assessments & mariculture data", "No", "Yes", "Yes", "India"),
-    ("Animals", "Aquatic, Marine & Fisheries", "Indian Fisheries & Aquaculture", "NFDB & ICAR-CIFA Indian Aquaculture Species Portal", "https://nfdb.gov.in/", "Indian freshwater & brackishwater aquaculture (IMC, Vannamei shrimp, Pangasius, Tilapia) advisories", "No", "Yes", "Yes", "India"),
-    ("Animals", "Aquatic, Marine & Fisheries", "Indian Fisheries & Aquaculture", "INCOIS Potential Fishing Zones (PFZ) Advisories", "https://incois.gov.in/", "Satellite-derived Indian coastal fish aggregation zones, sea surface temperature & tuna advisories", "No", "Yes", "Yes", "India"),
+    # 3. AQUATIC, MARINE & FISHERIES (Finfish, Prawns/Shrimp, Crabs, Pearl Oysters/Molluscs, Corals & Deep Sea)
+    ("Animals", "Aquatic, Marine & Fisheries", "Crustaceans (Prawns, Shrimp, Crabs & Lobsters)", "ICAR-CIBA Shrimp & Mud Crab Aquaculture Portal (India)", "https://ciba.res.in/", "Brackishwater L. vannamei, Black Tiger shrimp & mud crab farming advisories, disease diagnostics & hatcheries", "No", "Yes", "Yes", "India"),
+    ("Animals", "Aquatic, Marine & Fisheries", "Crustaceans (Prawns, Shrimp, Crabs & Lobsters)", "MPEDA Indian Shrimp, Crab & Seafood Export Data", "https://mpeda.gov.in/", "Item/market/port-wise Indian frozen shrimp, scampi, crab & lobster export stats and EU-approved units", "No", "Yes", "Yes", "India"),
+    ("Animals", "Aquatic, Marine & Fisheries", "Crustaceans (Prawns, Shrimp, Crabs & Lobsters)", "Coastal Aquaculture Authority (CAA) India Registry", "https://caa.gov.in/", "Registered Indian coastal shrimp/crab farms, SPF broodstock suppliers, and hatchery approvals", "No", "Yes", "Yes", "India"),
+    ("Animals", "Aquatic, Marine & Fisheries", "Crustaceans (Prawns, Shrimp, Crabs & Lobsters)", "DecaNet (World Register of Marine Decapoda)", "https://www.decanet.info/", "Global taxonomic database for all prawns, shrimps, crabs, lobsters, and hermit crabs", "No", "Yes", "Yes", "Global"),
+    ("Animals", "Aquatic, Marine & Fisheries", "Molluscs, Shellfish & Pearl Oysters", "MolluscDB (Pearl Oyster, Bivalve & Shell Genome DB)", "https://molluscdb.org/", "Genomic, transcriptome, and shell biomineralization database for pearl oysters, clams, mussels & scallops", "No", "Yes", "Yes", "Global"),
+    ("Animals", "Aquatic, Marine & Fisheries", "Molluscs, Shellfish & Pearl Oysters", "WoRMS MolluscaBase (Shells, Pearls & Cephalopods)", "https://www.molluscabase.org/", "Global taxonomic registry for pearl oysters (Pinctada), cowries, conchs, squids, octopuses & bivalves", "No", "Yes", "Yes", "Global"),
+    ("Animals", "Aquatic, Marine & Fisheries", "Molluscs, Shellfish & Pearl Oysters", "ICAR-CMFRI Pearl Oyster, Mussel & Clam Mariculture", "https://www.cmfri.org.in/", "Indian marine pearl culture (Pinctada fucata), green mussel, edible oyster & coastal shellfish stock data", "No", "Yes", "Yes", "India"),
+    ("Animals", "Aquatic, Marine & Fisheries", "Molluscs, Shellfish & Pearl Oysters", "FAO uFiSH Global Fish & Shellfish Composition DB", "https://www.fao.org/infoods/", "Global nutritional and species composition profiles across finfish, crustaceans, and bivalve molluscs", "No", "Yes", "Yes", "Global"),
+    ("Animals", "Aquatic, Marine & Fisheries", "Deep-Sea, Corals & Marine Ecosystems", "Allen Coral Atlas & NOAA Coral Reef Watch API", "https://allencoralatlas.org/", "Global coral reef benthic habitat maps, bleaching heat stress alerts, and reef ecosystem telemetry", "No", "Yes", "Yes", "Global"),
+    ("Animals", "Aquatic, Marine & Fisheries", "Deep-Sea, Corals & Marine Ecosystems", "CMLRE Indian Ocean Deep-Sea & Coral Reef Surveys", "https://www.cmlre.gov.in/", "MoES India deep-sea benthic fauna, Lakshadweep/Andaman coral reefs, and marine biodiversity datasets", "No", "Yes", "Yes", "India"),
+    ("Animals", "Aquatic, Marine & Fisheries", "Finfish Taxonomy & Sustainable Fisheries", "WoRMS (World Register of Marine Species) REST API", "https://www.marinespecies.org/rest/", "Authoritative taxonomic classification and nomenclature for all marine organisms", "No", "Yes", "Yes", "Global"),
+    ("Animals", "Aquatic, Marine & Fisheries", "Finfish Taxonomy & Sustainable Fisheries", "OBIS (Ocean Biodiversity Information System) API", "https://api.obis.org/", "Global marine species distribution, depth profiles, and ocean biogeography records", "No", "Yes", "Yes", "Global"),
+    ("Animals", "Aquatic, Marine & Fisheries", "Finfish Taxonomy & Sustainable Fisheries", "FishBase & SeaLifeBase Open Taxonomic Datasets", "https://www.fishbase.se/", "35,000+ finfish species growth parameters, feeding habits, aquaculture traits & water tolerances", "No", "Yes", "Yes", "Global"),
+    ("Animals", "Aquatic, Marine & Fisheries", "Finfish Taxonomy & Sustainable Fisheries", "NOAA FishWatch Sustainable Seafood API", "https://www.fishwatch.gov/", "Population status, harvest rates, nutritional profiles, and sustainability of marine species", "No", "Yes", "Yes", "Global"),
+    ("Animals", "Aquatic, Marine & Fisheries", "Finfish Taxonomy & Sustainable Fisheries", "NFDB & ICAR-CIFA Indian Freshwater Aquaculture Portal", "https://nfdb.gov.in/", "Indian freshwater aquaculture (IMC, scampi prawn, Pangasius, Tilapia) brood banks & advisories", "No", "Yes", "Yes", "India"),
+    ("Animals", "Aquatic, Marine & Fisheries", "Finfish Taxonomy & Sustainable Fisheries", "INCOIS Potential Fishing Zones (PFZ) Advisories", "https://incois.gov.in/", "Satellite-derived Indian coastal fish aggregation zones, sea surface temperature & tuna advisories", "No", "Yes", "Yes", "India"),
 
     # 4. LIVESTOCK, DAIRY & VETERINARY HEALTH
-    ("Animals", "Livestock, Dairy & Veterinary Health", "Global Veterinary & One Health Standards", "WOAH (WAHIS) World Animal Health Disease API", "https://wahis.woah.org/", "Global surveillance alerts for avian influenza, FMD, aquaculture pathogens, and livestock diseases", "No", "Yes", "Yes", "Global"),
+    ("Animals", "Livestock, Dairy & Veterinary Health", "Global Veterinary & One Health Standards", "WOAH (WAHIS) World Animal Health Disease API", "https://wahis.woah.org/", "Global surveillance alerts for avian influenza, FMD, shrimp/fish pathogens, and livestock diseases", "No", "Yes", "Yes", "Global"),
     ("Animals", "Livestock, Dairy & Veterinary Health", "Global Veterinary & One Health Standards", "OpenFDA Animal & Veterinary Adverse Events API", "https://open.fda.gov/apis/animalandveterinary/event/", "Veterinary drug and animal feed adverse event reports across companion and livestock species", "No", "Yes", "Yes", "Global"),
     ("Animals", "Livestock, Dairy & Veterinary Health", "Indian Livestock, Breeds & Dairy", "ICAR-NBAGR Registered Indian Livestock & Poultry Breeds", "https://nbagr.icar.gov.in/", "Official registry of 200+ indigenous Indian cattle (Gir, Ongole, Sahiwal), buffalo, goat & poultry breeds", "No", "Yes", "Yes", "India"),
     ("Animals", "Livestock, Dairy & Veterinary Health", "Indian Livestock, Breeds & Dairy", "DAHD 20th Livestock Census & Fisheries Stats (data.gov.in)", "https://dahd.gov.in/", "State and district-wise Indian livestock population, milk/egg/meat production & veterinary infrastructure", "apiKey", "Yes", "Yes", "India"),
@@ -44,7 +53,7 @@ ANIMALS_COMPLETE = [
 
     # 5. COMPANION PETS, SHELTERS & BREEDS
     ("Animals", "Companion Pets, Shelters & Breeds", "Pet Adoption, Shelters & Welfare", "RescueGroups.org Animal Adoption REST API", "https://userguide.rescuegroups.org/display/APIDG/API+Developers+Guide+Home", "Search adoptable pets, shelter organizations, breeds, and animal welfare listings", "apiKey", "Yes", "Yes", "Global"),
-    ("Animals", "Companion Pets, Shelters & Breeds", "Pet Adoption, Shelters & Welfare", "Adopt-a-Pet Open Shelter Listings API", "https://www.adoptapet.com/", "Real-time adoptable dog, cat, and small animal shelter feeds by postal code", "apiKey", "Yes", "Yes", "Global"),
+    ("Animals", "Companion Pets, Shelters & Welfare", "Pet Adoption, Shelters & Welfare", "Adopt-a-Pet Open Shelter Listings API", "https://www.adoptapet.com/", "Real-time adoptable dog, cat, and small animal shelter feeds by postal code", "apiKey", "Yes", "Yes", "Global"),
     ("Animals", "Companion Pets, Shelters & Breeds", "Pet Adoption, Shelters & Welfare", "AWBI (Animal Welfare Board of India) Standards & Registry", "https://awbi.gov.in/", "Recognized Indian animal welfare organizations, ABC/ARV guidelines, and pet shop regulations", "No", "Yes", "Yes", "India"),
     ("Animals", "Companion Pets, Shelters & Breeds", "Felines, Canines & Breed Catalogs", "TheDogAPI (Breeds, Temperament & Images)", "https://thedogapi.com/", "Detailed canine breed weights, lifespans, temperaments, and high-res photos", "apiKey", "Yes", "Yes", "Global"),
     ("Animals", "Companion Pets, Shelters & Breeds", "Felines, Canines & Breed Catalogs", "TheCatAPI (Feline Breeds & Images)", "https://thecatapi.com/", "Feline breed traits, origin, intelligence scores, and curated cat imagery", "apiKey", "Yes", "Yes", "Global"),
@@ -58,6 +67,12 @@ ANIMALS_COMPLETE = [
     ("Animals", "Zoos, Entomology & General Fauna", "Zoo Catalogs, Insects & Wildlife Media", "SCAN (Symbiota Collections of Arthropods Network)", "https://scan-bugs.org/", "30M+ entomology, pollinator, bee, and insect specimen occurrence records", "No", "Yes", "Yes", "Global"),
     ("Animals", "Zoos, Entomology & General Fauna", "Zoo Catalogs, Insects & Wildlife Media", "RandomFox, RandomDuck & Shibe.online Image APIs", "https://randomfox.ca/floof/", "Zero-auth JSON APIs serving random wildlife and animal photos for UI placeholders", "No", "Yes", "Yes", "Global"),
     ("Animals", "Zoos, Entomology & General Fauna", "Zoo Catalogs, Insects & Wildlife Media", "PlaceBear & Quokka.pics Placeholder APIs", "https://placebear.com/", "Dynamic bear and quokka placeholder images at custom dimensions", "No", "Yes", "Yes", "Global"),
+]
+
+# Fix typo on Adopt-a-Pet sub_category
+ANIMALS_COMPLETE = [
+    (a[0], "Companion Pets, Shelters & Breeds" if a[1] == "Companion Pets, Shelters & Welfare" else a[1], a[2], a[3], a[4], a[5], a[6], a[7], a[8], a[9])
+    for a in ANIMALS_COMPLETE
 ]
 
 conn = sqlite3.connect(DB_PATH)
@@ -96,7 +111,7 @@ conn.close()
 clean_json = [{k: v for k, v in r.items() if k != "id"} for r in rows]
 JSON_PATH.write_text(json.dumps(clean_json, indent=2, ensure_ascii=False), encoding="utf-8")
 
-print(f"Category #2 (Animals) 100/100 Verified:")
+print(f"Category #2 (Animals) Expanded & Verified:")
 print(f"  - Total APIs: {an_total} ({an_global} Global + {an_india} India)")
 for s, cnt in subs:
     print(f"    * {s}: {cnt} APIs")
